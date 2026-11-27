@@ -1,0 +1,7 @@
+{
+  "name": "oracle-doc-translate",
+  "version": "1.0.0",
+  "private": true,
+  "allowScripts": ["node-html-parser", "turndown", "domino", "htmlparser2", "parse5"],
+  "dependencies": {}
+}

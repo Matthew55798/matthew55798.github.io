@@ -1,0 +1,1444 @@
+[
+ {
+  "href": "index.html",
+  "title": "Title and Copyright Information",
+  "children": []
+ },
+ {
+  "href": "preface.html#GUID-5F15F0CC-29ED-4DC0-9EE8-2659AC1B10DB",
+  "title": "Preface",
+  "children": [
+   {
+    "href": "preface.html#GUID-5B76CDC4-5DCA-4985-9A01-BABAC5FBA80A",
+    "title": "Audience",
+    "children": []
+   },
+   {
+    "href": "preface.html#GUID-E409CC44-9A8F-4043-82C8-6B95CD939296",
+    "title": "Documentation Accessibility",
+    "children": []
+   },
+   {
+    "href": "preface.html#GUID-D9438CD9-E379-427A-BDD4-D76D33926C52",
+    "title": "Related Documents",
+    "children": []
+   },
+   {
+    "href": "preface.html#GUID-5319E198-FAF5-4F76-BB07-AE75B148ED81",
+    "title": "Conventions",
+    "children": []
+   }
+  ]
+ },
+ {
+  "href": "release-changes.html#GUID-4D008B24-963D-49D9-B7B8-FCC94D0112D0",
+  "title": "Changes in This Release for Oracle Database In-Memory Guide",
+  "children": [
+   {
+    "href": "release-changes.html#GUID-5F2A86AC-CDB6-413E-A7EC-B31F0A421F9F",
+    "title": "Changes in Oracle Database Release 19c, Version 19.20",
+    "children": []
+   },
+   {
+    "href": "release-changes.html#GUID-86859391-C6E4-4F50-9A15-2758C8212DE5",
+    "title": "Changes in Oracle Database Release 19c, Version 19.8",
+    "children": [
+     {
+      "href": "release-changes.html#GUID-972657A6-8FF8-4F40-AEC1-94F7D91C6F29",
+      "title": "New Features",
+      "children": []
+     }
+    ]
+   },
+   {
+    "href": "release-changes.html#GUID-A6B43FF2-55BE-4D2F-B6C6-B322212174E6",
+    "title": "Changes in Oracle Database Release 19c, Version 19.1",
+    "children": [
+     {
+      "href": "release-changes.html#GUID-B5130FB7-530E-4651-8B62-70E59EA42197",
+      "title": "New Features",
+      "children": []
+     }
+    ]
+   },
+   {
+    "href": "release-changes.html#GUID-6C8A38D5-C532-4E7F-AA11-BCCA95B4C194",
+    "title": "Changes in Oracle Database Release 18c, Version 18.1",
+    "children": [
+     {
+      "href": "release-changes.html#GUID-24F117E4-9FFA-4B2B-8048-622BE14D9844",
+      "title": "New Features",
+      "children": []
+     }
+    ]
+   },
+   {
+    "href": "release-changes.html#GUID-A3283C2A-9B05-4526-B46D-088B0C0FE859",
+    "title": "Changes in Oracle Database 12c Release 2 (12.2.0.1)",
+    "children": [
+     {
+      "href": "release-changes.html#GUID-969EBFFC-B4A9-4423-944D-320E540D804B",
+      "title": "New Features",
+      "children": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "href": "concepts-for-the-im-column-store.html#GUID-5A72B48A-8427-41AE-9220-E46042BC90C4",
+  "title": "Part I Oracle Database In-Memory Concepts",
+  "children": [
+   {
+    "href": "intro-to-in-memory-column-store.html#GUID-BFA53515-7643-41E5-A296-654AB4A9F9E7",
+    "title": "1 Introduction to Oracle Database In-Memory",
+    "children": [
+     {
+      "href": "intro-to-in-memory-column-store.html#GUID-AB46CCB2-C8A5-4411-A761-B6797DC81997",
+      "title": "1.1 Challenges for Analytic Applications",
+      "children": []
+     },
+     {
+      "href": "intro-to-in-memory-column-store.html#GUID-8829AB0F-4395-4899-A6C4-DD98632EE951",
+      "title": "1.2 The Single-Format Approach",
+      "children": []
+     },
+     {
+      "href": "intro-to-in-memory-column-store.html#GUID-B4DC96ED-0907-4974-9347-2FFBC24EBBDB",
+      "title": "1.3 The Oracle Database In-Memory Solution",
+      "children": [
+       {
+        "href": "intro-to-in-memory-column-store.html#GUID-4D7DF329-6C4F-4717-8A79-386D33BB773C",
+        "title": "1.3.1 What Is Database In-Memory?",
+        "children": [
+         {
+          "href": "intro-to-in-memory-column-store.html#GUID-92EBDBFF-F85C-4510-9798-7CB69D69397D",
+          "title": "1.3.1.1 IM Column Store",
+          "children": []
+         },
+         {
+          "href": "intro-to-in-memory-column-store.html#GUID-0E4FE17F-3B8E-4601-AE6D-4D3E23180C8C",
+          "title": "1.3.1.2 Advanced Query Optimizations",
+          "children": []
+         },
+         {
+          "href": "intro-to-in-memory-column-store.html#GUID-47E1ADDB-1B89-4038-9FBE-FFE7E6BDACDF",
+          "title": "1.3.1.3 High Availability Support",
+          "children": []
+         }
+        ]
+       },
+       {
+        "href": "intro-to-in-memory-column-store.html#GUID-692158BA-8A08-4CAB-97EA-CD2C6EBEC54D",
+        "title": "1.3.2 Improved Performance for Analytic Queries",
+        "children": [
+         {
+          "href": "intro-to-in-memory-column-store.html#GUID-F3B15B7D-E753-42FF-9F3E-31B6289006DE",
+          "title": "1.3.2.1 Improved Performance for Data Scans",
+          "children": []
+         },
+         {
+          "href": "intro-to-in-memory-column-store.html#GUID-E81427FA-A601-41BE-814C-068399060945",
+          "title": "1.3.2.2 Improved Performance for Joins",
+          "children": []
+         },
+         {
+          "href": "intro-to-in-memory-column-store.html#GUID-3DAB2C9A-EEFC-4961-9D33-C16E3F13CB51",
+          "title": "1.3.2.3 Improved Performance for Aggregation",
+          "children": []
+         }
+        ]
+       },
+       {
+        "href": "intro-to-in-memory-column-store.html#GUID-FAFE6FAC-5F41-47DC-9F07-4EA9CF136725",
+        "title": "1.3.3 Improved Performance for Mixed Workloads",
+        "children": []
+       },
+       {
+        "href": "intro-to-in-memory-column-store.html#GUID-3C7A9421-141C-43F8-9CFC-D0D516E19D3B",
+        "title": "1.3.4 In-Memory Support for Exadata Flash Cache",
+        "children": []
+       },
+       {
+        "href": "intro-to-in-memory-column-store.html#GUID-E5703810-9D3A-42CB-B38D-D7851D322938",
+        "title": "1.3.5 High Availability Support",
+        "children": []
+       },
+       {
+        "href": "intro-to-in-memory-column-store.html#GUID-602270F6-E676-4EFC-A732-6DADC1645933",
+        "title": "1.3.6 Ease of Adoption",
+        "children": []
+       }
+      ]
+     },
+     {
+      "href": "intro-to-in-memory-column-store.html#GUID-50E76567-3AD4-4886-A3B0-A9089C67F9A7",
+      "title": "1.4 Requirements for Database In-Memory",
+      "children": []
+     },
+     {
+      "href": "intro-to-in-memory-column-store.html#GUID-CF71CBF3-C82B-40C0-A4C4-A9E31919D610",
+      "title": "1.5 Principal Tasks for Database In-Memory",
+      "children": []
+     },
+     {
+      "href": "intro-to-in-memory-column-store.html#GUID-54764B12-9A27-405B-AD02-8BF5140CA078",
+      "title": "1.6 Tools for the IM Column Store",
+      "children": [
+       {
+        "href": "intro-to-in-memory-column-store.html#GUID-8FCA05F6-8158-42EC-B698-4B20F8983DDF",
+        "title": "1.6.1 In-Memory Eligibility Test",
+        "children": []
+       },
+       {
+        "href": "intro-to-in-memory-column-store.html#GUID-8BAFE308-549E-4D81-AF93-5B82C6DBC9E4",
+        "title": "1.6.2 In-Memory Advisor",
+        "children": []
+       },
+       {
+        "href": "intro-to-in-memory-column-store.html#GUID-C6815A1E-5F2D-4D33-A8BE-12E0FB23573E",
+        "title": "1.6.3 Cloud Control Pages for the IM Column Store",
+        "children": []
+       },
+       {
+        "href": "intro-to-in-memory-column-store.html#GUID-197500CB-7C77-4F55-A0F7-945A6D3A3673",
+        "title": "1.6.4 Oracle Compression Advisor",
+        "children": []
+       },
+       {
+        "href": "intro-to-in-memory-column-store.html#GUID-9B555677-823F-4F30-B918-BD4E72E6FD90",
+        "title": "1.6.5 Oracle Data Pump and the IM Column Store",
+        "children": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "href": "in-memory-column-store-architecture.html#GUID-EEA265EE-8FBA-4457-8C3F-315B9EEA2224",
+    "title": "2 In-Memory Column Store Architecture",
+    "children": [
+     {
+      "href": "in-memory-column-store-architecture.html#GUID-FF2499C5-C582-496A-B547-CFE49C84185E",
+      "title": "2.1 Dual-Format: Column and Row",
+      "children": [
+       {
+        "href": "in-memory-column-store-architecture.html#GUID-2D072622-139C-4617-88ED-F07D530B8E1E",
+        "title": "2.1.1 Columnar Data in the In-Memory Area",
+        "children": [
+         {
+          "href": "in-memory-column-store-architecture.html#GUID-C5D36B41-A8C7-4A09-A9B1-55748922EC09",
+          "title": "2.1.1.1 Size of the In-Memory Area",
+          "children": []
+         },
+         {
+          "href": "in-memory-column-store-architecture.html#GUID-74B9B6CD-CF94-4883-ABF0-8EFCE4E69BC8",
+          "title": "2.1.1.2 Memory Pools in the In-Memory Area",
+          "children": []
+         }
+        ]
+       },
+       {
+        "href": "in-memory-column-store-architecture.html#GUID-93893C03-EEBD-46E5-8C08-7E120EB643A6",
+        "title": "2.1.2 Row Data in the Database Buffer Cache",
+        "children": []
+       }
+      ]
+     },
+     {
+      "href": "in-memory-column-store-architecture.html#GUID-D61E56A9-B152-49D1-9956-BE9E882E3DE1",
+      "title": "2.2 In-Memory Storage Units",
+      "children": [
+       {
+        "href": "in-memory-column-store-architecture.html#GUID-50A30EC3-1CD1-4BFC-9BD1-9AC55D0B4AAE",
+        "title": "2.2.1 In-Memory Compression Units (IMCUs)",
+        "children": [
+         {
+          "href": "in-memory-column-store-architecture.html#GUID-5DFDC353-CE50-4E26-9DFD-E6046A1582A8",
+          "title": "2.2.1.1 IMCUs and Schema Objects",
+          "children": [
+           {
+            "href": "in-memory-column-store-architecture.html#GUID-EF783480-CF7A-40B9-8824-11AD3EDFEF41",
+            "title": "2.2.1.1.1 IMCUs and INMEMORY Columns",
+            "children": []
+           },
+           {
+            "href": "in-memory-column-store-architecture.html#GUID-E652C13F-FD52-49D2-B968-3B1A03F7F1ED",
+            "title": "2.2.1.1.2 In-Memory Compression",
+            "children": []
+           },
+           {
+            "href": "in-memory-column-store-architecture.html#GUID-C1CAECB5-87F3-49E4-9F90-488A6834764F",
+            "title": "2.2.1.1.3 IMCUs and Rows",
+            "children": []
+           }
+          ]
+         },
+         {
+          "href": "in-memory-column-store-architecture.html#GUID-DD7106DB-0BCE-4251-B808-8341507FDFC7",
+          "title": "2.2.1.2 Column Compression Units (CUs)",
+          "children": [
+           {
+            "href": "in-memory-column-store-architecture.html#GUID-DDF4E628-0A07-42F3-8B8E-2B166F6A824E",
+            "title": "2.2.1.2.1 Structure of a CU",
+            "children": []
+           },
+           {
+            "href": "in-memory-column-store-architecture.html#GUID-729DBF0D-7DE4-4B1A-886E-8BE5F6017DAB",
+            "title": "2.2.1.2.2 Local Dictionary",
+            "children": []
+           }
+          ]
+         },
+         {
+          "href": "in-memory-column-store-architecture.html#GUID-A38FF2B6-506E-412A-9FE5-1CE709556379",
+          "title": "2.2.1.3 In-Memory Storage Indexes",
+          "children": []
+         }
+        ]
+       },
+       {
+        "href": "in-memory-column-store-architecture.html#GUID-850DDEFB-6B9F-461B-AAF0-DB6DAFAFCBA2",
+        "title": "2.2.2 Snapshot Metadata Units (SMUs)",
+        "children": [
+         {
+          "href": "in-memory-column-store-architecture.html#GUID-344E6053-2B12-4E8D-B37C-7B74D8F02DCF",
+          "title": "2.2.2.1 IMCUs and SMUs",
+          "children": []
+         },
+         {
+          "href": "in-memory-column-store-architecture.html#GUID-2CA38EA0-26A0-44E7-97AD-A4156964BDC1",
+          "title": "2.2.2.2 Transaction Journal",
+          "children": []
+         }
+        ]
+       },
+       {
+        "href": "in-memory-column-store-architecture.html#GUID-E1A74436-E719-4FC3-A141-41B160792E51",
+        "title": "2.2.3 In-Memory Expression Units (IMEUs)",
+        "children": []
+       }
+      ]
+     },
+     {
+      "href": "in-memory-column-store-architecture.html#GUID-BF90E4D7-DA7B-4B2B-A0BB-AE88E0C39757",
+      "title": "2.3 Expression Statistics Store (ESS)",
+      "children": []
+     },
+     {
+      "href": "in-memory-column-store-architecture.html#GUID-15B0EEBC-31F6-4192-957A-56D79B7E63E2",
+      "title": "2.4 In-Memory Process Architecture",
+      "children": [
+       {
+        "href": "in-memory-column-store-architecture.html#GUID-6ABDC0F5-0932-43D1-97F5-E827A102F23E",
+        "title": "2.4.1 In-Memory Coordinator Process (IMCO)",
+        "children": []
+       },
+       {
+        "href": "in-memory-column-store-architecture.html#GUID-C91A11F9-CFB7-4919-A8D7-8572ED1CAEF3",
+        "title": "2.4.2 Space Management Worker Processes (Wnnn)",
+        "children": []
+       },
+       {
+        "href": "in-memory-column-store-architecture.html#GUID-68EA52F3-D62F-474D-99FB-729A6AE43D70",
+        "title": "2.4.3 In-Memory Dynamic Scans",
+        "children": [
+         {
+          "href": "in-memory-column-store-architecture.html#GUID-F2F87876-E138-43D1-ADD6-D9A5D5903C59",
+          "title": "2.4.3.1 Purpose of IM Dynamic Scans",
+          "children": []
+         },
+         {
+          "href": "in-memory-column-store-architecture.html#GUID-CB4A29B8-46EA-417C-B9CC-6F65295A69E9",
+          "title": "2.4.3.2 How IM Dynamic Scans Work",
+          "children": [
+           {
+            "href": "in-memory-column-store-architecture.html#GUID-4DDD1A53-D634-4201-B46F-626DAE16A447",
+            "title": "2.4.3.2.1 About Lightweight Threads",
+            "children": []
+           },
+           {
+            "href": "in-memory-column-store-architecture.html#GUID-9DD695DF-A4A9-408C-A7FE-9AC001B0590A",
+            "title": "2.4.3.2.2 When the Database Considers IM Dynamic Scans",
+            "children": []
+           },
+           {
+            "href": "in-memory-column-store-architecture.html#GUID-0D557669-B378-4514-A0D3-FBE054AA9F57",
+            "title": "2.4.3.2.3 How IM Dynamic Scans Work",
+            "children": []
+           }
+          ]
+         },
+         {
+          "href": "in-memory-column-store-architecture.html#GUID-C5D44481-13B9-4C6F-BD6E-B6E75A901BA5",
+          "title": "2.4.3.3 Interface for IM Dynamic Scans",
+          "children": []
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "href": "in-memory-column-store-architecture.html#GUID-8DCA5CC5-69F6-4F26-AE94-49810F742310",
+      "title": "2.5 CPU Architecture: SIMD Vector Processing",
+      "children": [
+       {
+        "href": "in-memory-column-store-architecture.html#GUID-3F150041-3EBC-4EC7-AE95-4B17CD5960EA",
+        "title": "2.5.1 SIMD and Oracle LOBs",
+        "children": []
+       },
+       {
+        "href": "in-memory-column-store-architecture.html#GUID-C7D70CB1-8BD8-4252-89ED-59C88F7C9534",
+        "title": "2.5.2 SIMD and Oracle Numbers",
+        "children": []
+       },
+       {
+        "href": "in-memory-column-store-architecture.html#GUID-A48C2F4B-52E7-4BB7-8649-D315C78413C4",
+        "title": "2.5.3 SIMD and Exadata Smart Flash Cache",
+        "children": []
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "href": "configuring-the-im-column-store.html#GUID-8844C889-E381-4B77-8A51-7AA6462B14D7",
+  "title": "Part II Configuring and Populating the IM Column Store",
+  "children": [
+   {
+    "href": "enabling-the-im-column-store.html#GUID-3CC8549A-A394-49CC-A907-AEB471A19CB3",
+    "title": "3 Enabling and Sizing the IM Column Store",
+    "children": [
+     {
+      "href": "enabling-the-im-column-store.html#GUID-B48BA16D-CDBF-414F-A3BC-8442791F8480",
+      "title": "3.1 Overview of Enabling the IM Column Store",
+      "children": []
+     },
+     {
+      "href": "enabling-the-im-column-store.html#GUID-C8BE1A75-CD24-4573-9747-C25D88E3106F",
+      "title": "3.2 Estimating the Required Size of the IM Column Store",
+      "children": []
+     },
+     {
+      "href": "enabling-the-im-column-store.html#GUID-6A220D69-66BA-4C50-8FAB-D5004C96B215",
+      "title": "3.3 Enabling the IM Column Store for a Database",
+      "children": []
+     },
+     {
+      "href": "enabling-the-im-column-store.html#GUID-48581A2D-1650-410D-8E02-1D8250CCDBED",
+      "title": "3.4 Increasing the Size of the IM Column Store Dynamically",
+      "children": []
+     },
+     {
+      "href": "enabling-the-im-column-store.html#GUID-B42D6CAF-8B02-4C17-8686-C3E58C170BDE",
+      "title": "3.5 Disabling the IM Column Store",
+      "children": []
+     }
+    ]
+   },
+   {
+    "href": "populating-objects-in-memory.html#GUID-C5F856BF-70E3-41C6-A1BA-1E94D7D230B8",
+    "title": "4 Enabling Objects for In-Memory Population",
+    "children": [
+     {
+      "href": "populating-objects-in-memory.html#GUID-BFD476E7-C70D-4906-8B10-D33BC1E768C0",
+      "title": "4.1 About Manually Enabling Objects for In-Memory Population",
+      "children": [
+       {
+        "href": "populating-objects-in-memory.html#GUID-F1395406-6385-4FB4-9A9F-4144183DCC3B",
+        "title": "4.1.1 Purpose of Enabling Objects for In-Memory Population",
+        "children": []
+       },
+       {
+        "href": "populating-objects-in-memory.html#GUID-29A8026E-FACC-494B-9BC9-E0D2C9E6B4C3",
+        "title": "4.1.2 How In-Memory Population Works",
+        "children": [
+         {
+          "href": "populating-objects-in-memory.html#GUID-DE12F0E2-8BEC-4326-A816-D812E54A3D12",
+          "title": "4.1.2.1 Prioritization of In-Memory Population",
+          "children": []
+         },
+         {
+          "href": "populating-objects-in-memory.html#GUID-DF723C06-62FE-4E5A-8BE0-0703695A7886",
+          "title": "4.1.2.2 How Background Processes Populate IMCUs",
+          "children": []
+         }
+        ]
+       },
+       {
+        "href": "populating-objects-in-memory.html#GUID-B50145A4-3A97-48DD-8AA3-7E239E926261",
+        "title": "4.1.3 Controls for In-Memory Objects",
+        "children": [
+         {
+          "href": "populating-objects-in-memory.html#GUID-5D4B2A1F-815F-4FDC-91F8-E5CF7179985B",
+          "title": "4.1.3.1 The INMEMORY Subclause",
+          "children": [
+           {
+            "href": "populating-objects-in-memory.html#GUID-2AA11DCC-5744-42C3-81FB-B2BF9A695DCA",
+            "title": "4.1.3.1.1 In-Memory Tables",
+            "children": []
+           },
+           {
+            "href": "populating-objects-in-memory.html#GUID-37E2E218-33A2-490E-891D-B627906DE16B",
+            "title": "4.1.3.1.2 In-Memory External Tables",
+            "children": []
+           },
+           {
+            "href": "populating-objects-in-memory.html#GUID-64B4046F-C3E3-49EB-928E-6502AA58EF4A",
+            "title": "4.1.3.1.3 In-Memory Materialized Views",
+            "children": []
+           },
+           {
+            "href": "populating-objects-in-memory.html#GUID-C06CE2D2-72A2-427F-ADAD-0AC689D02580",
+            "title": "4.1.3.1.4 In-Memory Tablespaces",
+            "children": []
+           }
+          ]
+         },
+         {
+          "href": "populating-objects-in-memory.html#GUID-B37DCA18-7CDA-425A-883B-036B70714F85",
+          "title": "4.1.3.2 Priority Options for the Population of In-Memory Objects",
+          "children": []
+         },
+         {
+          "href": "populating-objects-in-memory.html#GUID-1965B8FE-B34E-42D9-9E97-45D6579162A4",
+          "title": "4.1.3.3 IM Column Store Compression Methods",
+          "children": []
+         },
+         {
+          "href": "populating-objects-in-memory.html#GUID-6E37613F-564B-4619-B9B3-CAEB09427E98",
+          "title": "4.1.3.4 Oracle Compression Advisor",
+          "children": []
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "href": "populating-objects-in-memory.html#GUID-C5D0A470-C06A-4EE2-AA1A-B221FFEB663B",
+      "title": "4.2 Enabling and Disabling Tables for the IM Column Store",
+      "children": [
+       {
+        "href": "populating-objects-in-memory.html#GUID-FB360DEE-45DB-49FF-8510-541473AAD707",
+        "title": "4.2.1 Enabling New Tables for the In-Memory Column Store",
+        "children": []
+       },
+       {
+        "href": "populating-objects-in-memory.html#GUID-94F1D24C-ABEA-403D-B1D4-43B331321FFE",
+        "title": "4.2.2 Enabling and Disabling Existing Tables for the IM Column Store",
+        "children": []
+       },
+       {
+        "href": "populating-objects-in-memory.html#GUID-F482BE39-36B9-4146-B335-8BEFBA3B3496",
+        "title": "4.2.3 Enabling and Disabling Tables for the IM Column Store",
+        "children": [
+         {
+          "href": "populating-objects-in-memory.html#GUID-21EBEB55-6898-40C8-B60A-36052D34D73C",
+          "title": "4.2.3.1 Creating an In-Memory Table: Example",
+          "children": []
+         },
+         {
+          "href": "populating-objects-in-memory.html#GUID-E1378020-4ED0-4C79-A555-0687314D72BC",
+          "title": "4.2.3.2 Creating a Table with In-Memory Partitions: Example",
+          "children": []
+         },
+         {
+          "href": "populating-objects-in-memory.html#GUID-55107DB5-36DD-4654-94D0-D0BC6979B2E4",
+          "title": "4.2.3.3 Creating an In-Memory External Table: Example",
+          "children": []
+         },
+         {
+          "href": "populating-objects-in-memory.html#GUID-38898326-7C23-4ECA-A474-F2FE4B103CC9",
+          "title": "4.2.3.4 Creating and Populating a Hybrid External Table: Example",
+          "children": []
+         },
+         {
+          "href": "populating-objects-in-memory.html#GUID-D259986C-DD74-4E72-B467-15B5858FB2CC",
+          "title": "4.2.3.5 Enabling an Existing Table for the IM Column Store: Example",
+          "children": []
+         },
+         {
+          "href": "populating-objects-in-memory.html#GUID-99483384-3F93-482C-A4BE-63EFA9F05C1A",
+          "title": "4.2.3.6 Setting In-Memory Compression to FOR CAPACITY LOW: Example",
+          "children": []
+         },
+         {
+          "href": "populating-objects-in-memory.html#GUID-C427E06F-AB27-4013-B7CE-223FF15E14AA",
+          "title": "4.2.3.7 Setting In-Memory Priority to HIGH: Example",
+          "children": []
+         },
+         {
+          "href": "populating-objects-in-memory.html#GUID-2D5D74B5-F89B-4E67-B177-1509185B473E",
+          "title": "4.2.3.8 Changing the Compression and Priority Settings for an In-Memory Table: Example",
+          "children": []
+         },
+         {
+          "href": "populating-objects-in-memory.html#GUID-DF52530E-137B-4FAC-AC1E-017D10B9519C",
+          "title": "4.2.3.9 Disabling a Table for the IM Column Store: Example",
+          "children": []
+         },
+         {
+          "href": "populating-objects-in-memory.html#GUID-E71618B8-AB50-48AB-8529-02F6A8F17FD4",
+          "title": "4.2.3.10 Disabling Columnar Format on Exadata Smart Flash Cache: Example",
+          "children": []
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "href": "populating-objects-in-memory.html#GUID-452D19AE-EB5F-44AC-A1AD-70CF10D2D347",
+      "title": "4.3 Enabling and Disabling Columns for In-Memory Tables",
+      "children": [
+       {
+        "href": "populating-objects-in-memory.html#GUID-C0BC34D3-2BD8-41A5-B2F0-9AB109C1B617",
+        "title": "4.3.1 About Enabling INMEMORY Columns",
+        "children": []
+       },
+       {
+        "href": "populating-objects-in-memory.html#GUID-E75BEB47-6242-418B-9DE8-8AAC8910A2FA",
+        "title": "4.3.2 Enabling IM Virtual Columns",
+        "children": []
+       },
+       {
+        "href": "populating-objects-in-memory.html#GUID-128BA141-FB78-4828-B3EE-6FDAB6E23E2E",
+        "title": "4.3.3 Enabling a Subset of Columns for the IM Column Store: Example",
+        "children": []
+       },
+       {
+        "href": "populating-objects-in-memory.html#GUID-9E123407-13BA-4566-933D-6E4473C8FE5C",
+        "title": "4.3.4 Specifying INMEMORY Column Attributes on a NO INMEMORY Table: Example",
+        "children": []
+       }
+      ]
+     },
+     {
+      "href": "populating-objects-in-memory.html#GUID-636A1675-838D-4004-9CDB-70783DC72C6B",
+      "title": "4.4 Enabling and Disabling Tablespaces for the IM Column Store",
+      "children": []
+     },
+     {
+      "href": "populating-objects-in-memory.html#GUID-8C3B4A9B-DC69-4207-A935-8DB4B3AC94FA",
+      "title": "4.5 Enabling and Disabling Materialized Views for the IM Column Store",
+      "children": []
+     }
+    ]
+   },
+   {
+    "href": "populating-the-imcs-manually.html#GUID-A9113275-BCD4-4C0E-8A25-2388005E3360",
+    "title": "5 Populating the IM Column Store Manually",
+    "children": [
+     {
+      "href": "populating-the-imcs-manually.html#GUID-27A7D4CB-E0E7-4496-9C82-3284596EB0B0",
+      "title": "5.1 About Manual Population of In-Memory Objects",
+      "children": [
+       {
+        "href": "populating-the-imcs-manually.html#GUID-07007572-F30C-48F1-930D-867C1A7E76CB",
+        "title": "5.1.1 Population Using SELECT",
+        "children": []
+       },
+       {
+        "href": "populating-the-imcs-manually.html#GUID-3B20C2FC-EB04-4456-A0CD-FBDB1109E097",
+        "title": "5.1.2 Population Using DBMS_INMEMORY.POPULATE",
+        "children": []
+       },
+       {
+        "href": "populating-the-imcs-manually.html#GUID-F6A7B21A-3C1B-4E79-AE6B-A2708B39110D",
+        "title": "5.1.3 Population Using DBMS_INMEMORY_ADMIN.POPULATE_WAIT",
+        "children": []
+       },
+       {
+        "href": "populating-the-imcs-manually.html#GUID-60789205-70D3-47D2-969C-67FD45A1CD19",
+        "title": "5.1.4 Population Using DBMS_INMEMORY.REPOPULATE",
+        "children": []
+       }
+      ]
+     },
+     {
+      "href": "populating-the-imcs-manually.html#GUID-F2D1098A-F26D-40B8-8B26-14018B0928FB",
+      "title": "5.2 Forcing Initial Population of an In-Memory Object",
+      "children": []
+     },
+     {
+      "href": "populating-the-imcs-manually.html#GUID-FDF5D7FF-0BEA-4E90-B534-624E942CFF20",
+      "title": "5.3 Populating In-Memory Tables Manually: Examples",
+      "children": [
+       {
+        "href": "populating-the-imcs-manually.html#GUID-BFE0ACA9-86C0-4575-B447-5F5CE3E1CDD5",
+        "title": "5.3.1 Populating an In-Memory Table Using a Full Table Scan: Example",
+        "children": []
+       },
+       {
+        "href": "populating-the-imcs-manually.html#GUID-A1B65E31-2EAD-4721-8842-E601D420A16A",
+        "title": "5.3.2 Populating a Table Using the POPULATE Procedure: Example",
+        "children": []
+       },
+       {
+        "href": "populating-the-imcs-manually.html#GUID-034F9E53-A631-40BE-B8B5-AAD2A5E09A65",
+        "title": "5.3.3 Setting a Timeout Using the POPULATE_WAIT Function: Example",
+        "children": []
+       },
+       {
+        "href": "populating-the-imcs-manually.html#GUID-F1B26BDD-614B-4E4C-A986-8977B4B27DF0",
+        "title": "5.3.4 Populating an In-Memory External Table Using DBMS_INMEMORY.POPULATE: Example",
+        "children": []
+       },
+       {
+        "href": "populating-the-imcs-manually.html#GUID-2738BEB5-6A24-4160-9044-E1BD12321047",
+        "title": "5.3.5 Refreshing an In-Memory External Table Using the REPOPULATE Procedure: Example",
+        "children": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "href": "configuring-memory-management.html#GUID-562D95E0-0B2E-4B0A-A75E-C44052FB3BE1",
+    "title": "6 Automating Management of In-Memory Objects",
+    "children": [
+     {
+      "href": "configuring-memory-management.html#GUID-895C9AF1-7FD3-47D2-B8E7-079A39A88068",
+      "title": "6.1 Enabling ADO for the IM Column Store",
+      "children": [
+       {
+        "href": "configuring-memory-management.html#GUID-8228EE59-831D-44CB-AF22-3C2D8EBD6E27",
+        "title": "6.1.1 About ADO Policies and the IM Column Store",
+        "children": []
+       },
+       {
+        "href": "configuring-memory-management.html#GUID-45E3D9C8-A40D-409C-A640-50F20817A1D3",
+        "title": "6.1.2 Purpose of ADO and the IM Column Store",
+        "children": []
+       },
+       {
+        "href": "configuring-memory-management.html#GUID-39290247-D08E-426B-B0EC-6CEA369F7A7C",
+        "title": "6.1.3 How ADO Works with Columnar Data",
+        "children": [
+         {
+          "href": "configuring-memory-management.html#GUID-DE6B25DF-0041-434B-B755-D9A9739EA0D8",
+          "title": "6.1.3.1 How Heat Map Works",
+          "children": []
+         },
+         {
+          "href": "configuring-memory-management.html#GUID-31B56CFD-81D1-45F7-AC96-FE38BCAD2B0D",
+          "title": "6.1.3.2 How Policy Evaluation Works",
+          "children": []
+         }
+        ]
+       },
+       {
+        "href": "configuring-memory-management.html#GUID-A484CA43-CFB3-4409-B0CD-0BE0ABCE87BE",
+        "title": "6.1.4 Controls for ADO and the IM Column Store",
+        "children": []
+       },
+       {
+        "href": "configuring-memory-management.html#GUID-43F98ACA-675E-4458-9DD1-5BDA137A7E43",
+        "title": "6.1.5 Creating an ADO Policy for the IM Column Store",
+        "children": []
+       }
+      ]
+     },
+     {
+      "href": "configuring-memory-management.html#GUID-B2473D1F-AEAF-4802-9E28-85B3D823093C",
+      "title": "6.2 Configuring Automatic In-Memory",
+      "children": [
+       {
+        "href": "configuring-memory-management.html#GUID-4FBE20C4-5524-45C1-8E71-C679B8B760F5",
+        "title": "6.2.1 Purpose of Automatic In-Memory",
+        "children": []
+       },
+       {
+        "href": "configuring-memory-management.html#GUID-D06C8FD9-7872-4B97-B22C-19CC07BB566A",
+        "title": "6.2.2 How Automatic In-Memory Works",
+        "children": []
+       },
+       {
+        "href": "configuring-memory-management.html#GUID-F5D88D68-8A80-4D80-B08F-C6F132797B47",
+        "title": "6.2.3 User Interface for Automatic In-Memory",
+        "children": []
+       },
+       {
+        "href": "configuring-memory-management.html#GUID-16F41E6C-3E7F-420C-B7BB-1B0E6D864B59",
+        "title": "6.2.4 Controlling Automatic In-Memory",
+        "children": []
+       },
+       {
+        "href": "configuring-memory-management.html#GUID-5A2CAB56-8C24-414D-9444-74E4BB87255B",
+        "title": "6.2.5 Setting the Time Interval for Automatic In-Memory",
+        "children": []
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "href": "advanced-optimizations-for-in-memory-queries.html#GUID-33034151-7BD7-4186-B336-C693FBB27634",
+  "title": "Part III Optimizing In-Memory Queries",
+  "children": [
+   {
+    "href": "optimizing-in-memory-expressions.html#GUID-5F82168D-A024-4F96-B3AF-7DA4C52908B8",
+    "title": "7 Optimizing Queries with In-Memory Expressions",
+    "children": [
+     {
+      "href": "optimizing-in-memory-expressions.html#GUID-1B849DAF-277E-4B09-8275-367592115B06",
+      "title": "7.1 About IM Expressions",
+      "children": [
+       {
+        "href": "optimizing-in-memory-expressions.html#GUID-C241A1F0-2DC7-46F9-8CB8-F72ABE2C4081",
+        "title": "7.1.1 Purpose of IM Expressions",
+        "children": []
+       },
+       {
+        "href": "optimizing-in-memory-expressions.html#GUID-0F5B137B-A900-4946-ADDF-75AD3055802F",
+        "title": "7.1.2 How IM Expressions Work",
+        "children": [
+         {
+          "href": "optimizing-in-memory-expressions.html#GUID-FDA8B0D3-6339-4E19-8D2D-EEA0A7529B46",
+          "title": "7.1.2.1 IM Expressions Infrastructure",
+          "children": []
+         },
+         {
+          "href": "optimizing-in-memory-expressions.html#GUID-B9E46C0C-F076-4651-A476-4B137A0E8A71",
+          "title": "7.1.2.2 Capture of IM Expressions",
+          "children": [
+           {
+            "href": "optimizing-in-memory-expressions.html#GUID-8A7D3942-774D-4143-A087-81DBCD2C176B",
+            "title": "7.1.2.2.1 Expression Capture Interval",
+            "children": []
+           },
+           {
+            "href": "optimizing-in-memory-expressions.html#GUID-05B20684-447D-40A0-974D-665893F00695",
+            "title": "7.1.2.2.2 Hidden SYS_IME Virtual Columns",
+            "children": []
+           }
+          ]
+         },
+         {
+          "href": "optimizing-in-memory-expressions.html#GUID-3E1BF45A-7BB3-4B7E-A4FE-819FE22D232B",
+          "title": "7.1.2.3 How the ESS Works",
+          "children": []
+         },
+         {
+          "href": "optimizing-in-memory-expressions.html#GUID-5ECB1746-6616-48D2-899C-55338628A871",
+          "title": "7.1.2.4 How the Database Populates IM Expressions",
+          "children": []
+         },
+         {
+          "href": "optimizing-in-memory-expressions.html#GUID-576D47DF-3B3C-4162-B193-65DC01AC797B",
+          "title": "7.1.2.5 How IMEUs Relate to IMCUs",
+          "children": []
+         }
+        ]
+       },
+       {
+        "href": "optimizing-in-memory-expressions.html#GUID-F823DF2B-2FD0-4E81-AB55-B06A52B098B7",
+        "title": "7.1.3 User Interfaces for IM Expressions",
+        "children": [
+         {
+          "href": "optimizing-in-memory-expressions.html#GUID-F74CB689-DE3A-4A5B-AD34-816002DD6408",
+          "title": "7.1.3.1 INMEMORY_EXPRESSIONS_USAGE",
+          "children": []
+         },
+         {
+          "href": "optimizing-in-memory-expressions.html#GUID-7D9F419F-A787-4BE7-A277-EF0EDCADE49C",
+          "title": "7.1.3.2 DBMS_INMEMORY_ADMIN and DBMS_INMEMORY",
+          "children": []
+         }
+        ]
+       },
+       {
+        "href": "optimizing-in-memory-expressions.html#GUID-5D07375B-1F63-49BD-80E0-28B5363607A2",
+        "title": "7.1.4 Basic Tasks for IM Expressions",
+        "children": []
+       }
+      ]
+     },
+     {
+      "href": "optimizing-in-memory-expressions.html#GUID-B2342B74-D67D-4B16-9CC7-C31CA69903CC",
+      "title": "7.2 Configuring IM Expression Usage",
+      "children": []
+     },
+     {
+      "href": "optimizing-in-memory-expressions.html#GUID-DE164F9A-64E9-4A28-B906-A8CDEC0C1974",
+      "title": "7.3 Capturing and Populating IM Expressions",
+      "children": []
+     },
+     {
+      "href": "optimizing-in-memory-expressions.html#GUID-581C803B-56F2-4FD6-95DB-40B6B85DE857",
+      "title": "7.4 Dropping IM Expressions",
+      "children": []
+     }
+    ]
+   },
+   {
+    "href": "optimizing-queries-with-join-groups.html#GUID-3E5491C4-B345-4A8E-8B1B-8DC150C8A797",
+    "title": "8 Optimizing Joins with Join Groups",
+    "children": [
+     {
+      "href": "optimizing-queries-with-join-groups.html#GUID-5FC74CA4-FD3E-4A17-A40D-9EE4EC61F355",
+      "title": "8.1 About In-Memory Joins",
+      "children": []
+     },
+     {
+      "href": "optimizing-queries-with-join-groups.html#GUID-DC6B8DF7-C959-443F-B7D9-06ECA84BCD55",
+      "title": "8.2 About Join Groups",
+      "children": []
+     },
+     {
+      "href": "optimizing-queries-with-join-groups.html#GUID-5322DCBB-EC1A-435F-A552-C71A8879DE5B",
+      "title": "8.3 Purpose of Join Groups",
+      "children": []
+     },
+     {
+      "href": "optimizing-queries-with-join-groups.html#GUID-7972FD49-0418-4196-9069-A4F44D16A9F1",
+      "title": "8.4 How Join Groups Work",
+      "children": [
+       {
+        "href": "optimizing-queries-with-join-groups.html#GUID-88A573DD-99D3-48D7-8310-B46F70184793",
+        "title": "8.4.1 How a Join Group Uses a Common Dictionary",
+        "children": []
+       },
+       {
+        "href": "optimizing-queries-with-join-groups.html#GUID-94A4125F-E7DA-4462-8F8D-65AB8CB2BB63",
+        "title": "8.4.2 How a Join Group Optimizes Scans",
+        "children": []
+       }
+      ]
+     },
+     {
+      "href": "optimizing-queries-with-join-groups.html#GUID-B09C155D-FE48-408F-AD69-5EAD85372E64",
+      "title": "8.5 When a Hash Join Uses Common Dictionary Encodings",
+      "children": []
+     },
+     {
+      "href": "optimizing-queries-with-join-groups.html#GUID-67D6F161-BEAD-495F-94C1-86D47B8A8E74",
+      "title": "8.6 Creating Join Groups",
+      "children": []
+     },
+     {
+      "href": "optimizing-queries-with-join-groups.html#GUID-5E6B9757-ADA2-408D-8FA4-274D36AE22E1",
+      "title": "8.7 Monitoring Join Group Usage",
+      "children": [
+       {
+        "href": "optimizing-queries-with-join-groups.html#GUID-A1CEDB0F-5ADF-42B1-82F7-EB3D895E20DC",
+        "title": "8.7.1 Monitoring Join Groups Using a SQL Monitor Report: Example",
+        "children": []
+       },
+       {
+        "href": "optimizing-queries-with-join-groups.html#GUID-8F56486B-B706-4A5B-96CA-FD7C46D1CEB1",
+        "title": "8.7.2 Monitoring Join Groups from the Command Line: Example",
+        "children": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "href": "optimizing-in-memory-aggregation.html#GUID-A9E6044E-DC81-44C7-8D0C-E77502722388",
+    "title": "9 Optimizing Aggregation",
+    "children": [
+     {
+      "href": "optimizing-in-memory-aggregation.html#GUID-2C4FA6C6-3DA8-4CEA-9EF0-294396D15077",
+      "title": "9.1 Optimizing In-Memory Aggregation with VECTOR GROUP BY",
+      "children": [
+       {
+        "href": "optimizing-in-memory-aggregation.html#GUID-C0C57677-E420-432C-9E1F-271011F0C775",
+        "title": "9.1.1 About IM Aggregation",
+        "children": []
+       },
+       {
+        "href": "optimizing-in-memory-aggregation.html#GUID-378D5929-2D9E-4211-B9E6-4EFA9CC42B7F",
+        "title": "9.1.2 Purpose of IM Aggregation",
+        "children": [
+         {
+          "href": "optimizing-in-memory-aggregation.html#GUID-0E4F30FE-674F-4284-90F7-520ED1DB427E",
+          "title": "9.1.2.1 When IM Aggregation Is Useful",
+          "children": []
+         },
+         {
+          "href": "optimizing-in-memory-aggregation.html#GUID-278FB268-D892-4556-BF7F-9F3EAD93B6A9",
+          "title": "9.1.2.2 When IM Aggregation Is Not Beneficial",
+          "children": []
+         }
+        ]
+       },
+       {
+        "href": "optimizing-in-memory-aggregation.html#GUID-59C1A480-4977-4635-9C5F-FEDD195F44ED",
+        "title": "9.1.3 How IM Aggregation Works",
+        "children": [
+         {
+          "href": "optimizing-in-memory-aggregation.html#GUID-C3786D7D-0FD6-44F7-93FD-468F3FA02056",
+          "title": "9.1.3.1 When the Optimizer Chooses IM Aggregation",
+          "children": []
+         },
+         {
+          "href": "optimizing-in-memory-aggregation.html#GUID-7A06072C-CC6A-4E47-B122-B9D74B3F2C68",
+          "title": "9.1.3.2 Key Vector",
+          "children": []
+         },
+         {
+          "href": "optimizing-in-memory-aggregation.html#GUID-5FE79500-B8C5-4DD7-A2DD-BDA83340B5FF",
+          "title": "9.1.3.3 Two Phases of IM Aggregation",
+          "children": []
+         },
+         {
+          "href": "optimizing-in-memory-aggregation.html#GUID-C425C017-8505-4924-A7AE-308C9BAF2454",
+          "title": "9.1.3.4 IM Aggregation: Scenario",
+          "children": [
+           {
+            "href": "optimizing-in-memory-aggregation.html#GUID-DDD8CDE8-85B4-4644-83FC-0E339CBEE8AE",
+            "title": "9.1.3.4.1 Sample Analytic Query of a Star Schema",
+            "children": []
+           },
+           {
+            "href": "optimizing-in-memory-aggregation.html#GUID-C739095A-8522-4748-8988-CE7E594E2B39",
+            "title": "9.1.3.4.2 Step 1: Key Vector and Temporary Table Creation for geography Dimension",
+            "children": []
+           },
+           {
+            "href": "optimizing-in-memory-aggregation.html#GUID-E22A075D-D027-4EEE-B670-B2D2DF50ED94",
+            "title": "9.1.3.4.3 Step 2: Key Vector and Temporary Table Creation for products Dimension",
+            "children": []
+           },
+           {
+            "href": "optimizing-in-memory-aggregation.html#GUID-1FC11741-E3D2-458F-9442-96E9247954CC",
+            "title": "9.1.3.4.4 Step 3: Key Vector Query Transformation",
+            "children": []
+           },
+           {
+            "href": "optimizing-in-memory-aggregation.html#GUID-F41F2AD3-3AA9-4702-8E90-3EAB8E3453E5",
+            "title": "9.1.3.4.5 Step 4: Row Filtering from Fact Table",
+            "children": []
+           },
+           {
+            "href": "optimizing-in-memory-aggregation.html#GUID-6A98F912-9D04-4570-99D9-A3D50E171186",
+            "title": "9.1.3.4.6 Step 5: Aggregation Using an Array",
+            "children": []
+           },
+           {
+            "href": "optimizing-in-memory-aggregation.html#GUID-699A1CCA-8324-4049-AFD3-457ADBF1D81A",
+            "title": "9.1.3.4.7 Step 6: Join Back to Temporary Tables",
+            "children": []
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "href": "optimizing-in-memory-aggregation.html#GUID-FA953802-7768-49D5-B70C-C057076F1F4A",
+        "title": "9.1.4 Controls for IM Aggregation",
+        "children": []
+       },
+       {
+        "href": "optimizing-in-memory-aggregation.html#GUID-5AB9792F-8030-4D13-BC12-8DB598A15459",
+        "title": "9.1.5 In-Memory Aggregation: Example",
+        "children": []
+       }
+      ]
+     },
+     {
+      "href": "optimizing-in-memory-aggregation.html#GUID-4321558D-853B-41A0-9098-4A45204F21BD",
+      "title": "9.2 Optimizing In-Memory Arithmetic",
+      "children": [
+       {
+        "href": "optimizing-in-memory-aggregation.html#GUID-1B4840FF-8917-4616-9768-82D39BB9D10F",
+        "title": "9.2.1 About In-Memory Optimized Arithmetic",
+        "children": []
+       },
+       {
+        "href": "optimizing-in-memory-aggregation.html#GUID-892AB0EB-2960-4D51-A2C1-9D9F291BAEFD",
+        "title": "9.2.2 Enabling and Disabling In-Memory Optimized Arithmetic",
+        "children": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "href": "repopulation-and-dml.html#GUID-85AB84D5-1308-430A-BED2-281F3E9515B2",
+    "title": "10 Optimizing Repopulation of the IM Column Store",
+    "children": [
+     {
+      "href": "repopulation-and-dml.html#GUID-857EFBD6-6D03-4543-9FAB-F66B5C16D0C7",
+      "title": "10.1 About Repopulation of the IM Column Store",
+      "children": [
+       {
+        "href": "repopulation-and-dml.html#GUID-35945277-B84B-45FB-A0A2-EFC0513702D2",
+        "title": "10.1.1 Row Modifications and the Transaction Journal",
+        "children": []
+       },
+       {
+        "href": "repopulation-and-dml.html#GUID-7FD4FA4E-E752-4B62-8FC2-55A9CC31704A",
+        "title": "10.1.2 Automatic Repopulation",
+        "children": []
+       },
+       {
+        "href": "repopulation-and-dml.html#GUID-8ECC0C1A-A42A-4FA5-9790-C0F54BFB6D25",
+        "title": "10.1.3 Manual Repopulation of External Tables",
+        "children": []
+       }
+      ]
+     },
+     {
+      "href": "repopulation-and-dml.html#GUID-ED2DDBF3-2279-4472-84F4-195C939435AC",
+      "title": "10.2 How Data Loading Works with the IM Column Store",
+      "children": [
+       {
+        "href": "repopulation-and-dml.html#GUID-A556E5A1-020A-4511-8DE7-8D5119CFB452",
+        "title": "10.2.1 How Conventional DML Works with the IM Column Store",
+        "children": [
+         {
+          "href": "repopulation-and-dml.html#GUID-BB1D4D35-35AF-4C19-BDC0-B4AC37D2C32F",
+          "title": "10.2.1.1 Staleness Threshold",
+          "children": []
+         },
+         {
+          "href": "repopulation-and-dml.html#GUID-B3C7EF3A-4AD0-48D2-9E72-F4EAB8129DF1",
+          "title": "10.2.1.2 Double Buffering",
+          "children": []
+         }
+        ]
+       },
+       {
+        "href": "repopulation-and-dml.html#GUID-A8AB9768-5695-44C7-8482-6BE18A415318",
+        "title": "10.2.2 How Direct Path Loads Work with the IM Column Store",
+        "children": []
+       },
+       {
+        "href": "repopulation-and-dml.html#GUID-B8D2EA63-7FC2-489A-BCD3-6A9D70480EEC",
+        "title": "10.2.3 How a Partition Exchange Load Works with the IM Column Store",
+        "children": []
+       }
+      ]
+     },
+     {
+      "href": "repopulation-and-dml.html#GUID-333C0C67-1422-4391-BBCB-2A10DF8AC612",
+      "title": "10.3 When the Database Repopulates the IM Column Store",
+      "children": [
+       {
+        "href": "repopulation-and-dml.html#GUID-F0D932EF-0D37-4DF9-99C5-ABBE7E354709",
+        "title": "10.3.1 Threshold-Based and Trickle Repopulation",
+        "children": []
+       },
+       {
+        "href": "repopulation-and-dml.html#GUID-3B9E3B8B-2AE9-469A-9DB9-367615A6FABC",
+        "title": "10.3.2 Factors Affecting Repopulation",
+        "children": []
+       }
+      ]
+     },
+     {
+      "href": "repopulation-and-dml.html#GUID-3ACF448A-C685-432B-84E9-DB8719CF3359",
+      "title": "10.4 Controls for Repopulation of the IM Column Store",
+      "children": []
+     },
+     {
+      "href": "repopulation-and-dml.html#GUID-0E33E887-A6D5-4D56-BFC5-43D3EDFE60D4",
+      "title": "10.5 Optimizing Trickle Repopulation: Tutorial",
+      "children": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "href": "high-availability-and-the-im-column-store.html#GUID-744E10A1-D345-4F73-82BD-6690CFF333D4",
+  "title": "Part IV High Availability and the IM Column Store",
+  "children": [
+   {
+    "href": "managing-im-faststart-for-im-column-store.html#GUID-CAA790EA-0CF6-44A8-A332-3CE23EC0FE79",
+    "title": "11 Managing IM FastStart for the IM Column Store",
+    "children": [
+     {
+      "href": "managing-im-faststart-for-im-column-store.html#GUID-54FAC938-78C2-487F-8E6E-016073C5B735",
+      "title": "11.1 About IM FastStart",
+      "children": [
+       {
+        "href": "managing-im-faststart-for-im-column-store.html#GUID-9320CD93-B260-4C4C-BD15-5B120454B577",
+        "title": "11.1.1 Purpose of IM FastStart",
+        "children": []
+       },
+       {
+        "href": "managing-im-faststart-for-im-column-store.html#GUID-0D6BE0E3-4E99-466E-AD1A-18404241C670",
+        "title": "11.1.2 How IM FastStart Works",
+        "children": [
+         {
+          "href": "managing-im-faststart-for-im-column-store.html#GUID-8B47B9F8-97D4-4D75-8238-333661F3CA96",
+          "title": "11.1.2.1 How the Database Manages the FastStart Area",
+          "children": []
+         },
+         {
+          "href": "managing-im-faststart-for-im-column-store.html#GUID-5ADACAB3-1D86-4894-A723-C32724A5A1A8",
+          "title": "11.1.2.2 How the Database Reads from the FastStart Area",
+          "children": []
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "href": "managing-im-faststart-for-im-column-store.html#GUID-682D850C-1387-48A9-A4EA-A332522E5F60",
+      "title": "11.2 Enabling IM FastStart for the IM Column Store",
+      "children": []
+     },
+     {
+      "href": "managing-im-faststart-for-im-column-store.html#GUID-949A3B49-C8B9-4188-A565-77369F3C1C1B",
+      "title": "11.3 Retrieving the Name of the Current IM FastStart Tablespace",
+      "children": []
+     },
+     {
+      "href": "managing-im-faststart-for-im-column-store.html#GUID-33F5A0CD-4459-446B-AA1B-C955BAFD2927",
+      "title": "11.4 Migrating the FastStart Area to a Different Tablespace",
+      "children": []
+     },
+     {
+      "href": "managing-im-faststart-for-im-column-store.html#GUID-566D88CD-D068-4794-88DA-5AFA373260C7",
+      "title": "11.5 Disabling IM FastStart for the IM Column Store",
+      "children": []
+     }
+    ]
+   },
+   {
+    "href": "deploying-in-memory-in-oracle-rac.html#GUID-E897E3E9-1163-4FAE-9C74-B8B83B515E31",
+    "title": "12 Deploying IM Column Stores in Oracle RAC",
+    "children": [
+     {
+      "href": "deploying-in-memory-in-oracle-rac.html#GUID-63748559-8BC8-473C-BE6E-453DD38ED9A3",
+      "title": "12.1 Overview of Database In-Memory and Oracle RAC",
+      "children": [
+       {
+        "href": "deploying-in-memory-in-oracle-rac.html#GUID-8B5CA79B-AADD-482A-A04C-E7A954BD04BF",
+        "title": "12.1.1 Multiple IM Column Stores",
+        "children": []
+       },
+       {
+        "href": "deploying-in-memory-in-oracle-rac.html#GUID-EC299917-17C4-4486-9371-A2DA7E1D5D02",
+        "title": "12.1.2 Distribution and Duplication of Columnar Data in Oracle RAC",
+        "children": [
+         {
+          "href": "deploying-in-memory-in-oracle-rac.html#GUID-45BCCDEF-426A-4152-A0BB-218032B128B2",
+          "title": "12.1.2.1 Distribution of Columnar Data in Oracle RAC",
+          "children": [
+           {
+            "href": "deploying-in-memory-in-oracle-rac.html#GUID-53C9BA44-AD00-4BAC-8219-1A34D9DB8ED7",
+            "title": "12.1.2.1.1 Distribution by Partition",
+            "children": []
+           },
+           {
+            "href": "deploying-in-memory-in-oracle-rac.html#GUID-32148BE2-9F5B-4989-8618-EC7FDFDA9213",
+            "title": "12.1.2.1.2 Distribution by Subpartition",
+            "children": []
+           },
+           {
+            "href": "deploying-in-memory-in-oracle-rac.html#GUID-97960A3E-FB5D-4DD5-B77F-ED9FA6958099",
+            "title": "12.1.2.1.3 Distribution by Rowid Range",
+            "children": []
+           }
+          ]
+         },
+         {
+          "href": "deploying-in-memory-in-oracle-rac.html#GUID-AF767E49-B4FB-4CCB-A7BF-C62E871E59AA",
+          "title": "12.1.2.2 Duplication of Columnar Data in Oracle RAC",
+          "children": [
+           {
+            "href": "deploying-in-memory-in-oracle-rac.html#GUID-B1A3E0D2-DE96-4DF5-B796-67FAB74B01AB",
+            "title": "12.1.2.2.1 DUPLICATE Clause in Oracle RAC",
+            "children": []
+           },
+           {
+            "href": "deploying-in-memory-in-oracle-rac.html#GUID-C979C5D2-944D-4422-8C92-430F92914975",
+            "title": "12.1.2.2.2 DUPLICATE ALL Clause in Oracle RAC",
+            "children": []
+           },
+           {
+            "href": "deploying-in-memory-in-oracle-rac.html#GUID-CDB1862E-CCDE-44D3-833E-66CCAC45E1CA",
+            "title": "12.1.2.2.3 NO DUPLICATE Clause in Oracle RAC",
+            "children": []
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "href": "deploying-in-memory-in-oracle-rac.html#GUID-86F5001A-9DFA-410B-9A01-BD7ACF1D8D07",
+        "title": "12.1.3 Parallelism in Oracle RAC",
+        "children": [
+         {
+          "href": "deploying-in-memory-in-oracle-rac.html#GUID-AAF65A8A-56E8-409C-94F9-1FB3B72B3260",
+          "title": "12.1.3.1 Serial and Parallel Queries in Oracle RAC",
+          "children": []
+         },
+         {
+          "href": "deploying-in-memory-in-oracle-rac.html#GUID-38008B94-65EA-4255-873A-B08839E88B59",
+          "title": "12.1.3.2 Auto DOP in Oracle RAC",
+          "children": []
+         }
+        ]
+       },
+       {
+        "href": "deploying-in-memory-in-oracle-rac.html#GUID-5FCDE9BB-4285-4270-B1AE-FF9D3FF2400B",
+        "title": "12.1.4 FastStart Area in Oracle RAC",
+        "children": []
+       }
+      ]
+     },
+     {
+      "href": "deploying-in-memory-in-oracle-rac.html#GUID-C6DE0126-DCD7-4E6C-B673-F8FE1AECD23C",
+      "title": "12.2 Configuring In-Memory Services in Oracle RAC",
+      "children": [
+       {
+        "href": "deploying-in-memory-in-oracle-rac.html#GUID-45D38B7B-91EB-4FE1-AC4B-0B9F7B50CFF8",
+        "title": "12.2.1 Instance-Level Service Controls",
+        "children": []
+       },
+       {
+        "href": "deploying-in-memory-in-oracle-rac.html#GUID-2CF933E4-102B-4C9B-9953-6953A8CE2BCE",
+        "title": "12.2.2 Object-Level Service Controls",
+        "children": []
+       },
+       {
+        "href": "deploying-in-memory-in-oracle-rac.html#GUID-3C829D4E-3082-4E46-A9CD-FC5A55419EA5",
+        "title": "12.2.3 Benefits of Services for Database In-Memory in Oracle RAC",
+        "children": []
+       },
+       {
+        "href": "deploying-in-memory-in-oracle-rac.html#GUID-631D6390-BAC3-4C6E-93E4-09D4F23525D2",
+        "title": "12.2.4 Configuring an In-Memory Service for a Subset of Nodes: Example",
+        "children": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "href": "deploying-im-column-store-with-adg.html#GUID-D7307BB7-2C8D-4A2C-98F6-B3F6000EFC20",
+    "title": "13 Deploying an IM Column Store with Oracle Active Data Guard",
+    "children": [
+     {
+      "href": "deploying-im-column-store-with-adg.html#GUID-636738E4-FA7A-4FCB-BB55-BBAFFAC7C698",
+      "title": "13.1 About Database In-Memory and Active Data Guard",
+      "children": [
+       {
+        "href": "deploying-im-column-store-with-adg.html#GUID-F5934C5A-34DE-46BA-ABD2-727E548B8D9F",
+        "title": "13.1.1 Purpose of IM Column Stores in Oracle Active Data Guard",
+        "children": [
+         {
+          "href": "deploying-im-column-store-with-adg.html#GUID-BCF259A8-C887-4F35-83D4-B3FFAE3A37BC",
+          "title": "13.1.1.1 Identical IM Column Stores in Primary and Standby Databases",
+          "children": []
+         },
+         {
+          "href": "deploying-im-column-store-with-adg.html#GUID-BB71407C-A16D-46BD-83CD-CEE5B8B7C944",
+          "title": "13.1.1.2 IM Column Store in Standby Database Only",
+          "children": []
+         },
+         {
+          "href": "deploying-im-column-store-with-adg.html#GUID-F76F3503-2012-49C1-9FAC-15B3FBC09BDA",
+          "title": "13.1.1.3 Different Objects in the Primary and Standby IM Column Stores",
+          "children": []
+         }
+        ]
+       },
+       {
+        "href": "deploying-im-column-store-with-adg.html#GUID-1FA09909-AF74-4DA1-A2C0-EA5E97430BFC",
+        "title": "13.1.2 How IM Column Stores Work in Oracle Active Data Guard",
+        "children": []
+       },
+       {
+        "href": "deploying-im-column-store-with-adg.html#GUID-025A18D1-73FC-498E-85BB-EC88812BCC00",
+        "title": "13.1.3 In-Memory Restrictions in Active Data Guard",
+        "children": []
+       }
+      ]
+     },
+     {
+      "href": "deploying-im-column-store-with-adg.html#GUID-1B891BD1-66E8-40CD-BCE0-C3532FC36222",
+      "title": "13.2 Configuring IM Column Stores in an Oracle Active Data Guard Environment",
+      "children": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "href": "in-memory-reference.html#GUID-1450AD7F-D5B6-41D6-AA3A-1E096697D963",
+  "title": "Part V Database In-Memory Reference",
+  "children": [
+   {
+    "href": "init-parameters-for-im-column-store.html#GUID-A67ABCAC-C6B9-499E-8AE0-BD7922B239BE",
+    "title": "14 In-Memory Initialization Parameters",
+    "children": []
+   },
+   {
+    "href": "views-related-to-im-column-store.html#GUID-2EBF8D9B-FA9E-4D67-8934-5908E6018D4E",
+    "title": "15 In-Memory Views",
+    "children": []
+   }
+  ]
+ },
+ {
+  "href": "using-im-column-store-in-enterprise-manager.html#GUID-A9E4D99B-9DBD-42F8-BC32-BECB0173B09C",
+  "title": "A Using IM Column Store in Cloud Control",
+  "children": [
+   {
+    "href": "using-im-column-store-in-enterprise-manager.html#GUID-7D673892-E274-40D8-9294-04ADFB1B2B95",
+    "title": "A.1 Meeting Prerequisites for Using IM Column Store in Cloud Control",
+    "children": []
+   },
+   {
+    "href": "using-im-column-store-in-enterprise-manager.html#GUID-0B27FF65-B721-416A-A1AD-16D1DFFFE0F5",
+    "title": "A.2 Using the In-Memory Column Store Central Home Page to Monitor In-Memory Support for Database Objects",
+    "children": []
+   },
+   {
+    "href": "using-im-column-store-in-enterprise-manager.html#GUID-CA0F4730-C008-4C49-84ED-BF9CAC69DD4B",
+    "title": "A.3 Specifying In-Memory Details When Creating a Table or Partition",
+    "children": []
+   },
+   {
+    "href": "using-im-column-store-in-enterprise-manager.html#GUID-D7E6794B-3B7C-42CB-94EF-FB9981FA4909",
+    "title": "A.4 Viewing or Editing IM Column Store Details of a Table",
+    "children": []
+   },
+   {
+    "href": "using-im-column-store-in-enterprise-manager.html#GUID-B61D1CAD-2BF2-4CF7-8B49-52E000225DC4",
+    "title": "A.5 Viewing or Editing IM Column Store Details of a Partition",
+    "children": []
+   },
+   {
+    "href": "using-im-column-store-in-enterprise-manager.html#GUID-708F6FEE-5E5C-4225-9A69-484D2EA0FBD1",
+    "title": "A.6 Specifying IM Column Store Details During Tablespace Creation",
+    "children": []
+   },
+   {
+    "href": "using-im-column-store-in-enterprise-manager.html#GUID-96918886-3DDD-48E0-BCDD-3AE8959D5814",
+    "title": "A.7 Viewing and Editing IM Column Store Details of a Tablespace",
+    "children": []
+   },
+   {
+    "href": "using-im-column-store-in-enterprise-manager.html#GUID-850F3D6F-67E6-43D5-AE98-F5BF19142B69",
+    "title": "A.8 Specifying IM Column Store Details During Materialized View Creation",
+    "children": []
+   },
+   {
+    "href": "using-im-column-store-in-enterprise-manager.html#GUID-3CF0518A-EABA-4DAA-91D0-A0BE7E17D306",
+    "title": "A.9 Viewing or Editing IM Column Store Details of a Materialized View",
+    "children": []
+   }
+  ]
+ },
+ {
+  "href": "glossary.html",
+  "title": "Glossary",
+  "children": []
+ },
+ {
+  "href": "book-index.html",
+  "title": "Index",
+  "children": []
+ }
+]

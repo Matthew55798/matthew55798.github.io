@@ -1,0 +1,390 @@
+[
+  {
+    "guide": "tgdba",
+    "page": "preface.html"
+  },
+  {
+    "guide": "tgdba",
+    "page": "index.html"
+  },
+  {
+    "guide": "tgdba",
+    "page": "changes-in-this-release.html"
+  },
+  {
+    "guide": "tgdba",
+    "page": "part-I-database-performance-fundamentals.html"
+  },
+  {
+    "guide": "tgdba",
+    "page": "performance-tuning-overview.html"
+  },
+  {
+    "guide": "tgdba",
+    "page": "designing-and-developing-for-performance.html"
+  },
+  {
+    "guide": "tgdba",
+    "page": "performance-improvement-methods.html"
+  },
+  {
+    "guide": "tgdba",
+    "page": "configuring-database-for-performance.html"
+  },
+  {
+    "guide": "tgdba",
+    "page": "part-II-diagnosing-and-tuning-database-performance.html"
+  },
+  {
+    "guide": "tgdba",
+    "page": "measuring-database-performance.html"
+  },
+  {
+    "guide": "tgdba",
+    "page": "gathering-database-statistics.html"
+  },
+  {
+    "guide": "tgdba",
+    "page": "automatic-performance-diagnostics.html"
+  },
+  {
+    "guide": "tgdba",
+    "page": "comparing-database-performance-over-time.html"
+  },
+  {
+    "guide": "tgdba",
+    "page": "analyzing-sampled-data.html"
+  },
+  {
+    "guide": "tgdba",
+    "page": "instance-tuning-using-performance-views.html"
+  },
+  {
+    "guide": "tgdba",
+    "page": "part-III-tuning-database-memory.html"
+  },
+  {
+    "guide": "tgdba",
+    "page": "database-memory-allocation.html"
+  },
+  {
+    "guide": "tgdba",
+    "page": "tuning-system-global-area.html"
+  },
+  {
+    "guide": "tgdba",
+    "page": "tuning-database-buffer-cache.html"
+  },
+  {
+    "guide": "tgdba",
+    "page": "tuning-shared-pool-and-large-pool.html"
+  },
+  {
+    "guide": "tgdba",
+    "page": "tuning-result-cache.html"
+  },
+  {
+    "guide": "tgdba",
+    "page": "tuning-program-global-area.html"
+  },
+  {
+    "guide": "tgdba",
+    "page": "part-IV-managing-system-resources.html"
+  },
+  {
+    "guide": "tgdba",
+    "page": "IO-configuration-and-design.html"
+  },
+  {
+    "guide": "tgdba",
+    "page": "managing-operating-system-resources.html"
+  },
+  {
+    "guide": "tgdba",
+    "page": "glossary.html"
+  },
+  {
+    "guide": "tgdba",
+    "page": "book-index.html"
+  },
+  {
+    "guide": "inmem",
+    "page": "preface.html"
+  },
+  {
+    "guide": "inmem",
+    "page": "index.html"
+  },
+  {
+    "guide": "inmem",
+    "page": "release-changes.html"
+  },
+  {
+    "guide": "inmem",
+    "page": "concepts-for-the-im-column-store.html"
+  },
+  {
+    "guide": "inmem",
+    "page": "intro-to-in-memory-column-store.html"
+  },
+  {
+    "guide": "inmem",
+    "page": "in-memory-column-store-architecture.html"
+  },
+  {
+    "guide": "inmem",
+    "page": "configuring-the-im-column-store.html"
+  },
+  {
+    "guide": "inmem",
+    "page": "enabling-the-im-column-store.html"
+  },
+  {
+    "guide": "inmem",
+    "page": "populating-objects-in-memory.html"
+  },
+  {
+    "guide": "inmem",
+    "page": "populating-the-imcs-manually.html"
+  },
+  {
+    "guide": "inmem",
+    "page": "configuring-memory-management.html"
+  },
+  {
+    "guide": "inmem",
+    "page": "advanced-optimizations-for-in-memory-queries.html"
+  },
+  {
+    "guide": "inmem",
+    "page": "optimizing-in-memory-expressions.html"
+  },
+  {
+    "guide": "inmem",
+    "page": "optimizing-queries-with-join-groups.html"
+  },
+  {
+    "guide": "inmem",
+    "page": "optimizing-in-memory-aggregation.html"
+  },
+  {
+    "guide": "inmem",
+    "page": "repopulation-and-dml.html"
+  },
+  {
+    "guide": "inmem",
+    "page": "high-availability-and-the-im-column-store.html"
+  },
+  {
+    "guide": "inmem",
+    "page": "managing-im-faststart-for-im-column-store.html"
+  },
+  {
+    "guide": "inmem",
+    "page": "deploying-in-memory-in-oracle-rac.html"
+  },
+  {
+    "guide": "inmem",
+    "page": "deploying-im-column-store-with-adg.html"
+  },
+  {
+    "guide": "inmem",
+    "page": "in-memory-reference.html"
+  },
+  {
+    "guide": "inmem",
+    "page": "init-parameters-for-im-column-store.html"
+  },
+  {
+    "guide": "inmem",
+    "page": "views-related-to-im-column-store.html"
+  },
+  {
+    "guide": "inmem",
+    "page": "using-im-column-store-in-enterprise-manager.html"
+  },
+  {
+    "guide": "inmem",
+    "page": "glossary.html"
+  },
+  {
+    "guide": "inmem",
+    "page": "book-index.html"
+  },
+  {
+    "guide": "tgsql",
+    "page": "preface.html"
+  },
+  {
+    "guide": "tgsql",
+    "page": "index.html"
+  },
+  {
+    "guide": "tgsql",
+    "page": "release-changes.html"
+  },
+  {
+    "guide": "tgsql",
+    "page": "sql-performance-fundamentals.html"
+  },
+  {
+    "guide": "tgsql",
+    "page": "introduction-to-sql-tuning.html"
+  },
+  {
+    "guide": "tgsql",
+    "page": "sql-performance-methodology.html"
+  },
+  {
+    "guide": "tgsql",
+    "page": "query-optimizer-fundamentals.html"
+  },
+  {
+    "guide": "tgsql",
+    "page": "sql-processing.html"
+  },
+  {
+    "guide": "tgsql",
+    "page": "query-optimizer-concepts.html"
+  },
+  {
+    "guide": "tgsql",
+    "page": "query-transformations.html"
+  },
+  {
+    "guide": "tgsql",
+    "page": "query-execution-plans.html"
+  },
+  {
+    "guide": "tgsql",
+    "page": "generating-and-displaying-execution-plans.html"
+  },
+  {
+    "guide": "tgsql",
+    "page": "optimizer-ref.html"
+  },
+  {
+    "guide": "tgsql",
+    "page": "sql-operators.html"
+  },
+  {
+    "guide": "tgsql",
+    "page": "optimizer-access-paths.html"
+  },
+  {
+    "guide": "tgsql",
+    "page": "joins.html"
+  },
+  {
+    "guide": "tgsql",
+    "page": "optimizer-statistics.html"
+  },
+  {
+    "guide": "tgsql",
+    "page": "optimizer-statistics-concepts.html"
+  },
+  {
+    "guide": "tgsql",
+    "page": "histograms.html"
+  },
+  {
+    "guide": "tgsql",
+    "page": "options-for-optimizer-statistics-gathering.html"
+  },
+  {
+    "guide": "tgsql",
+    "page": "gathering-optimizer-statistics.html"
+  },
+  {
+    "guide": "tgsql",
+    "page": "managing-extended-statistics.html"
+  },
+  {
+    "guide": "tgsql",
+    "page": "controlling-the-use-of-optimizer-statistics.html"
+  },
+  {
+    "guide": "tgsql",
+    "page": "managing-historical-optimizer-statistics.html"
+  },
+  {
+    "guide": "tgsql",
+    "page": "transporting-optimizer-statistics.html"
+  },
+  {
+    "guide": "tgsql",
+    "page": "optimizer-statistics-advisor.html"
+  },
+  {
+    "guide": "tgsql",
+    "page": "optimizer-controls.html"
+  },
+  {
+    "guide": "tgsql",
+    "page": "influencing-the-optimizer.html"
+  },
+  {
+    "guide": "tgsql",
+    "page": "improving-rwp-cursor-sharing.html"
+  },
+  {
+    "guide": "tgsql",
+    "page": "monitoring-and-tracing-sql.html"
+  },
+  {
+    "guide": "tgsql",
+    "page": "monitoring-database-operations.html"
+  },
+  {
+    "guide": "tgsql",
+    "page": "sql-test-case-builder.html"
+  },
+  {
+    "guide": "tgsql",
+    "page": "performing-application-tracing.html"
+  },
+  {
+    "guide": "tgsql",
+    "page": "automatic-sql-tuning.html"
+  },
+  {
+    "guide": "tgsql",
+    "page": "managing-sql-tuning-sets.html"
+  },
+  {
+    "guide": "tgsql",
+    "page": "sql-tuning-advisor.html"
+  },
+  {
+    "guide": "tgsql",
+    "page": "sql-access-advisor.html"
+  },
+  {
+    "guide": "tgsql",
+    "page": "sql-controls.html"
+  },
+  {
+    "guide": "tgsql",
+    "page": "managing-sql-profiles.html"
+  },
+  {
+    "guide": "tgsql",
+    "page": "overview-of-sql-plan-management.html"
+  },
+  {
+    "guide": "tgsql",
+    "page": "managing-sql-plan-baselines.html"
+  },
+  {
+    "guide": "tgsql",
+    "page": "migrating-stored-outlines.html"
+  },
+  {
+    "guide": "tgsql",
+    "page": "glossary.html"
+  },
+  {
+    "guide": "tgsql",
+    "page": "book-index.html"
+  }
+]

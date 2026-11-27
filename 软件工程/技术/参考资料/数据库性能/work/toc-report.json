@@ -1,0 +1,23 @@
+[
+  {
+    "guide": "tgdba",
+    "zhChars": 17669,
+    "enChars": 25124,
+    "zhAnchorLinks": 219,
+    "enAnchorLinks": 219
+  },
+  {
+    "guide": "inmem",
+    "zhChars": 7801,
+    "enChars": 11257,
+    "zhAnchorLinks": 71,
+    "enAnchorLinks": 71
+  },
+  {
+    "guide": "tgsql",
+    "zhChars": 12384,
+    "enChars": 18002,
+    "zhAnchorLinks": 148,
+    "enAnchorLinks": 148
+  }
+]

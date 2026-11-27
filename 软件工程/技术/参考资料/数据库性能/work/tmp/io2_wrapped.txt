@@ -1,0 +1,577 @@
+﻿[1] ## Orion Input Files
+[2] 
+[3] When you specify the Orion `鈥搕estname` <testname\> parameter, this sets the test name prefix for the Orion input and output filenames. The d
+[3] efault value for the `鈥搕estname` option is "orion".
+[4] 
+[5] The Orion input file, <testname\>.`lun` should contain a carriage-return-separated list of LUNs.
+[6] 
+[7] ## Orion Parameters
+[8] 
+[9] Use the Orion command parameters to specify the I/O workload type and to specify other Orion options.
+[10] 
+[11] ### Orion Required Parameter
+[12] 
+[13] The `鈥搑un` parameter is required with the Orion command. [Table 17-5](IO-configuration-and-design.md) describes the `鈥搑un` parameter.
+[14] 
+[15] Table 17-5 Required Orion Parameter
+[16] 
+[17] | Option       | Description                                                                                                                
+[17]                                                                                                                                             
+[17]                                                                                                                                             
+[17]                                                                                                                                             
+[17]                                                                                                                                             
+[17]                                                                                                                                             
+[17]                                                                                                                                             
+[17]                                                                                                                                             
+[17]                                                                                                                                             
+[17]                                                                                                                                             
+[17]                                                                                                                                             
+[17]                                                                                                                                             
+[17]                                                                                                                                             
+[17]                                                                                                                                             
+[17]                                                              | Default  |
+[18] | ------------ | ---------------------------------------------------------------------------------------------------------------------------
+[18] --------------------------------------------------------------------------------------------------------------------------------------------
+[18] --------------------------------------------------------------------------------------------------------------------------------------------
+[18] --------------------------------------------------------------------------------------------------------------------------------------------
+[18] --------------------------------------------------------------------------------------------------------------------------------------------
+[18] --------------------------------------------------------------------------------------------------------------------------------------------
+[18] --------------------------------------------------------------------------------------------------------------------------------------------
+[18] --------------------------------------------------------------------------------------------------------------------------------------------
+[18] --------------------------------------------------------------------------------------------------------------------------------------------
+[18] --------------------------------------------------------------------------------------------------------------------------------------------
+[18] --------------------------------------------------------------------------------------------------------------------------------------------
+[18] --------------------------------------------------------------------------------------------------------------------------------------------
+[18] --------------------------------------------------------------------------------------------------------------------------------------------
+[18] --------------------------------------------------------------------------------------------------------------------------------------------
+[18] ------------------------------------------------------------ | -------- |
+[19] | `鈥搑un` level | Specifies the test run level to be level. This option provides the run level and allows complex commands to be specified at
+[19]  the advanced level. If not set as `鈥搑un advanced`, then setting any other parameter, besides `鈥揷ache_size` or `鈥搗erbose`, results in an err
+[19] or. Except advanced, all of the `鈥搑un` level settings use a pre-specified set of parameters. The level must be one of: -   oltp Tests with r
+[19] andom small (8K) I/Os at increasing loads to determine the maximum IOPS. This parameter corresponds to the following Orion invocation: ``` %
+[19] > ./orion -run advanced \ -num_large 0 -size_small 8 -type rand \ -simulate concat -write 0 -duration 60 \ -matrix row ``` -   dss Tests wit
+[19] h random large (1M) I/Os at increasing loads to determine the maximum throughput. This parameter corresponds to the following Orion invocati
+[19] on: ``` %> ./orion -run advanced \ -num_small 0 -size_large 1024 -type rand \ -simulate concat -write 0 -duration 60 \ -matrix column ``` - 
+[19]   simple Generates the Small Random I/O and the Large Random I/O workloads for a range of load levels. In this option, small and large I/Os 
+[19] are tested in isolation. The only optional parameters that can be specified at this run level are `鈥揷ache_size` and `鈥搗erbose`. This paramet
+[19] er corresponds to the following Orion invocation: ``` %> ./orion -run advanced \ -size_small 8 -size_large 1024 -type rand \ -simulate conca
+[19] t -write 0 -duration 60 \ -matrix basic ``` -   normal Same as `simple`, but also generates combinations of the small random I/O and large r
+[19] andom I/O workloads for a range of loads. The only optional parameters that can be specified at this run level are `鈥揷ache_size` and `鈥搗erbo
+[19] se`. This parameter corresponds to the following Orion invocation: ``` %> ./orion -run advanced \ -size_small 8 -size_large 1024 -type rand 
+[19] \ -simulate concat -write 0 -duration 60 \ -matrix detailed ``` -   advanced Tests the workload you specify with optional parameters. Any of
+[19]  the optional parameters can be specified at this run level. | `normal` |
+[20] 
+[21] ### Orion Optional Parameters
+[22] 
+[23] Table 17-6 Optional Orion Parameters
+[24] 
+[25] | Option                     | Description                                                                                                  
+[25]                                                                                                                                             
+[25]                                                                                                                                             
+[25]                                                                                                                                             
+[25]                                                                                                                                             
+[25]                                                                                                                                             
+[25]                                                                                                                                             
+[25]                                                                                                                                             
+[25]                                                                                                                                             
+[25]                                                                                                                                             
+[25]                                                                                                                                             
+[25]                                                                              | Default                                                      
+[25]                                                                                                             |
+[26] | -------------------------- | -------------------------------------------------------------------------------------------------------------
+[26] --------------------------------------------------------------------------------------------------------------------------------------------
+[26] --------------------------------------------------------------------------------------------------------------------------------------------
+[26] --------------------------------------------------------------------------------------------------------------------------------------------
+[26] --------------------------------------------------------------------------------------------------------------------------------------------
+[26] --------------------------------------------------------------------------------------------------------------------------------------------
+[26] --------------------------------------------------------------------------------------------------------------------------------------------
+[26] --------------------------------------------------------------------------------------------------------------------------------------------
+[26] --------------------------------------------------------------------------------------------------------------------------------------------
+[26] --------------------------------------------------------------------------------------------------------------------------------------------
+[26] --------------------------------------------------------------------------------------------------------------------------------------------
+[26] ---------------------------------------------------------------------------- | -------------------------------------------------------------
+[26] ----------------------------------------------------------------------------------------------------------- |
+[27] | `鈥揷ache_size` num          | Size of the storage array's read or write cache (in MB). For Large Sequential I/O workloads, Orion warms the 
+[27] cache by doing random large I/Os before each data point. Orion uses the cache size to determine the duration for this cache warming operatio
+[27] n. If set to 0, do not perform cache warming. Unless this option is set to 0, Orion issues several unmeasured, random I/Os before each large
+[27]  sequential data point. These I/Os fill up the storage array's cache, if any, with random data so that I/Os from one data point do not resul
+[27] t in cache hits for the next data point. Read tests are preceded with junk reads and write tests are preceded with junk writes. If specified
+[27] , this 'cache warming' is performed until num MBs of I/O have been read or written.                                                         
+[27]                                                                                                                                             
+[27]                                                                                                                                             
+[27]                                                                                                                                             
+[27]                                                                                                                                             
+[27]                                                                                                                                             
+[27]                                                                              | Default Value: If not specified, warming occurs for a default
+[27]  amount of time (two minutes). That is, issue two minutes of unmeasured random I/Os before each data point. |
+[28] | `鈥揹uration` num\_seconds   | Set the duration to test each data point in seconds to the value num\_seconds.                               
+[28]                                                                                                                                             
+[28]                                                                                                                                             
+[28]                                                                                                                                             
+[28]                                                                                                                                             
+[28]                                                                                                                                             
+[28]                                                                                                                                             
+[28]                                                                                                                                             
+[28]                                                                                                                                             
+[28]                                                                                                                                             
+[28]                                                                                                                                             
+[28]                                                                              | Default Value: `60`                                          
+[28]                                                                                                             |
+[29] | `鈥揾elp`                    | Prints Orion help information. All other options are ignored with help set.                                  
+[29]                                                                                                                                             
+[29]                                                                                                                                             
+[29]                                                                                                                                             
+[29]                                                                                                                                             
+[29]                                                                                                                                             
+[29]                                                                                                                                             
+[29]                                                                                                                                             
+[29]                                                                                                                                             
+[29]                                                                                                                                             
+[29]                                                                                                                                             
+[29]                                                                              |                                                              
+[29]                                                                                                             |
+[30] | `鈥搈atrix` type             | Type of mixed workloads to test over a range of loads. An Orion test consists of multiple data point tests. T
+[30] he data point tests can be represented as a two-dimensional matrix. Each column in the matrix represents data point tests with the same smal
+[30] l I/O load, but varying large I/O loads. Each row represents data point tests with the same large I/O load, but varying small I/O loads. An 
+[30] Orion test can be for a single point, a single row, a single column, or the whole matrix, depending on the matrix type: -   basic: No mixed 
+[30] workload. The Small Random and Large Random/Sequential workloads are tested separately. Test small I/Os only, then large I/Os only. -   deta
+[30] iled: Small Random and Large Random/Sequential workloads are tested in combination. Test entire matrix. -   point: A single data point with 
+[30] S outstanding Small Random I/Os and L outstanding Large Random I/Os or sequential streams. S is set by the `鈥搉um_small` parameter. L is set 
+[30] by the `鈥搉um_large` parameter. Test with `鈥搉um_small` small I/Os, `鈥搉um_large` large I/Os. -   col: Large Random/Sequential workloads only. 
+[30] Test a varying large I/O load with `鈥搉um_small` small I/Os. -   row: Small Random workloads only. Test a varying small I/O load with `鈥搉um_l
+[30] arge` large I/Os. -   max: Same as detailed, but only tests the workload at the maximum load, specified by the `鈥搉um_small` and `鈥搉um_large`
+[30]  parameters. Test varying loads up to the `鈥搉um_small` and `鈥搉um_large` limits.                                                             
+[30]                                                                              | Default Value: `basic`                                       
+[30]                                                                                                             |
+[31] | 鈥揱num_disks` value         | Specify the number of physical disks used by the test. Used to generate a range for the load. Specifies the n
+[31] umber of disks (physical spindles). This number value is used to gauge the range of loads that Orion should test at. Increasing this paramet
+[31] er results in Orion using heavier I/O loads.                                                                                                
+[31]                                                                                                                                             
+[31]                                                                                                                                             
+[31]                                                                                                                                             
+[31]                                                                                                                                             
+[31]                                                                                                                                             
+[31]                                                                                                                                             
+[31]                                                                                                                                             
+[31]                                                                                                                                             
+[31]                                                                              | Default Value: the number of LUNs in <testname\>.lun.        
+[31]                                                                                                             |
+[32] | `鈥搉um_large` value         | Controls the large I/O load. Note, this option only applies when `鈥搈atrix` is specified as: `row`, `point`, o
+[32] r `max`. When the `鈥搕ype` option is set to `rand`, the parameter argument value specifies the number of outstanding large I/Os. When the `鈥搕
+[32] ype` option is set to `seq`, the parameter argument value specifies the number of sequential I/O streams.                                   
+[32]                                                                                                                                             
+[32]                                                                                                                                             
+[32]                                                                                                                                             
+[32]                                                                                                                                             
+[32]                                                                                                                                             
+[32]                                                                                                                                             
+[32]                                                                                                                                             
+[32]                                                                                                                                             
+[32]                                                                              | Default Value: no default                                    
+[32]                                                                                                             |
+[33] | `鈥搉um_smal`l               | Specify the maximum number of outstanding I/Os for the Small Random I/O workload. Note: this only applies whe
+[33] n `鈥搈atrix` is specified as `col`, `point`, or `max`.                                                                                       
+[33]                                                                                                                                             
+[33]                                                                                                                                             
+[33]                                                                                                                                             
+[33]                                                                                                                                             
+[33]                                                                                                                                             
+[33]                                                                                                                                             
+[33]                                                                                                                                             
+[33]                                                                                                                                             
+[33]                                                                                                                                             
+[33]                                                                              | Default Value: no default                                    
+[33]                                                                                                             |
+[34] | 鈥揱num_streamIO` num        | Specify the number of concurrent I/Os per stream as num. Note: this parameter is only used if `鈥搕ype` is `seq
+[34] `.                                                                                                                                          
+[34]                                                                                                                                             
+[34]                                                                                                                                             
+[34]                                                                                                                                             
+[34]                                                                                                                                             
+[34]                                                                                                                                             
+[34]                                                                                                                                             
+[34]                                                                                                                                             
+[34]                                                                                                                                             
+[34]                                                                                                                                             
+[34]                                                                              | Default Value: `4`                                           
+[34]                                                                                                             |
+[35] | `鈥搒imulate` type           | Data layout to simulate for Large Sequential I/O workload. Orion tests on a virtual LUN formed by combining s
+[35] pecified LUNs in one of these ways. The type is one: -   concat: A virtual volume is simulated by serially chaining the specified LUNs. A se
+[35] quential test over this virtual volume will go from some point to the end of each one LUN, followed by the beginning to end of the next LUN,
+[35]  and so on. -   raid0: A virtual volume is simulated by striping across the specified LUNs. Each sequential stream issues I/Os across all LU
+[35] Ns using raid0 striping. The stripe depth is 1M by default, to match the Oracle Automatic Storage Management stripe depth, and can be change
+[35] d with the `鈥搒tripe` parameter. The offsets for I/Os are determined as follows: For Small Random and Large Random workloads: -   The LUNs ar
+[35] e concatenated into a single virtual LUN (VLUN) and random offsets are chosen within the VLUN. For Large Sequential workloads: -   With stri
+[35] ping (`鈥搒imulate` `raid0`). The LUNs are used to create a single striped VLUN. With no concurrent Small Random workload, the sequential stre
+[35] ams start at fixed offsets within the striped VLUN. For n streams, stream i start at offset VLUNsize \* (i + 1) / (n + 1), unless n is 1, in
+[35]  which case the single stream start at offset 0. With a concurrent Small Random workload, streams start at random offsets within the striped
+[35]  VLUN. -   Without striping (`鈥搒imulate` `CONCAT`). The LUNs are concatenated into a single VLUN. The streams start at random offsets within
+[35]  the single VLUN. This parameter is typically only used if `鈥搕ype` is `seq`. | Default Value: `concat`                                      
+[35]                                                                                                             |
+[36] | `鈥搒ize_large` num          | Specify the num, size of the I/Os (in KB) for the Large Random or Sequential I/O workload.                   
+[36]                                                                                                                                             
+[36]                                                                                                                                             
+[36]                                                                                                                                             
+[36]                                                                                                                                             
+[36]                                                                                                                                             
+[36]                                                                                                                                             
+[36]                                                                                                                                             
+[36]                                                                                                                                             
+[36]                                                                                                                                             
+[36]                                                                                                                                             
+[36]                                                                              | Default Value: `1024`                                        
+[36]                                                                                                             |
+[37] | `鈥搒ize_small` num          | Specify the num, size of the I/Os (in KB) for the Small Random I/O workload.                                 
+[37]                                                                                                                                             
+[37]                                                                                                                                             
+[37]                                                                                                                                             
+[37]                                                                                                                                             
+[37]                                                                                                                                             
+[37]                                                                                                                                             
+[37]                                                                                                                                             
+[37]                                                                                                                                             
+[37]                                                                                                                                             
+[37]                                                                                                                                             
+[37]                                                                              | Default Value: `8`                                           
+[37]                                                                                                             |
+[38] | `鈥搒torax` type             | API to use for testing I/O workload. -   skgfr: Use operating system I/O layer. -   oss: Use OSS API for I/O 
+[38] with Cell server in an Exadata machine. -   asmlib: Use ASMLIB disk devices based storage API for I/O. -   odmlib: Use Direct NFS storage ba
+[38] sed API for I/O.                                                                                                                            
+[38]                                                                                                                                             
+[38]                                                                                                                                             
+[38]                                                                                                                                             
+[38]                                                                                                                                             
+[38]                                                                                                                                             
+[38]                                                                                                                                             
+[38]                                                                                                                                             
+[38]                                                                                                                                             
+[38]                                                                              | Default Value: `skgfr`                                       
+[38]                                                                                                             |
+[39] | `鈥搕estname` tname          | Specify the tname identifier for the test run. When specified, the input file containing the LUN disk or file
+[39]  names must be named <tname\>.lun. The output files are named with the prefix <tname\>\_.                                                   
+[39]                                                                                                                                             
+[39]                                                                                                                                             
+[39]                                                                                                                                             
+[39]                                                                                                                                             
+[39]                                                                                                                                             
+[39]                                                                                                                                             
+[39]                                                                                                                                             
+[39]                                                                                                                                             
+[39]                                                                                                                                             
+[39]                                                                              | Default Value: `orion`                                       
+[39]                                                                                                             |
+[40] | `鈥搕ype` \[`rand` | `seq`\] | Type of the Large I/O workload. -   rand: Randomly distributed large I/Os. -   seq: Sequential streams of lar
+[40] ge I/Os.                                                                                                                                    
+[40]                                                                                                                                             
+[40]                                                                                                                                             
+[40]                                                                                                                                             
+[40]                                                                                                                                             
+[40]                                                                                                                                             
+[40]                                                                                                                                             
+[40]                                                                                                                                             
+[40]                                                                                                                                             
+[40]                                                                                                                                             
+[40]                                                                              | Default Value: `rand`                                        
+[40]                                                                                                             |
+[41] | `鈥搗erbose`                 | Prints status and tracing information to standard output.                                                    
+[41]                                                                                                                                             
+[41]                                                                                                                                             
+[41]                                                                                                                                             
+[41]                                                                                                                                             
+[41]                                                                                                                                             
+[41]                                                                                                                                             
+[41]                                                                                                                                             
+[41]                                                                                                                                             
+[41]                                                                                                                                             
+[41]                                                                                                                                             
+[41]                                                                              | Default Value: option not set                                
+[41]                                                                                                             |
+[42] | `鈥搘rite` num\_write        | Specify the percentage of I/Os that are writes to num\_write; the rest being reads. This parameter applies to
+[42]  both the Large and Small I/O workloads. For Large Sequential I/Os, each stream is either read-only or write-only; the parameter specifies t
+[42] he percentage of streams that are write-only. The data written to disk is garbage and unrelated to any existing data on the disk. Caution: w
+[42] rite tests obliterate all data on the specified LUNS.                                                                                       
+[42]                                                                                                                                             
+[42]                                                                                                                                             
+[42]                                                                                                                                             
+[42]                                                                                                                                             
+[42]                                                                                                                                             
+[42]                                                                                                                                             
+[42]                                                                                                                                             
+[42]                                                                              | Default Value: `0`                                           
+[42]                                                                                                             |
+[43] 
+[44] > Note:
+[45] > 
+[46] > Write tests obliterate all data on the specified LUNS.
+[47] 
+[48] ### Orion Command Line Samples
+[49] 
+[50] The following provides sample Orion commands for different types of I/O workloads:
+[51] 
+[52] 1.  To evaluate storage for an OLTP database:
+[53]     
+[54]     ```
+[55]     -run oltp
+[56]     ```
+[57]     
+[58] 2.  To evaluate storage for a data warehouse:
+[59]     
+[60]     ```
+[61]     -run dss
+[62]     ```
+[63]     
+[64] 3.  For a basic set of data:
+[65]     
+[66]     ```
+[67]     -run normal
+[68]     ```
+[69]     
+[70] 4.  To understand your storage performance with read-only, small and large random I/O workload:
+[71]     
+[72]     ```
+[73]     $ orion -run simple
+[74]     ```
+[75]     
+[76] 5.  To understand your storage performance with a mixed small and large random I/O workload:
+[77]     
+[78]     ```
+[79]     $ orion -run normal
+[80]     ```
+[81]     
+[82] 6.  To generate combinations of 32KB and 1MB reads to random locations:
+[83]     
+[84]     ```
+[85]     $ orion -run advanced -size_small 32 \
+[86]     -size_large 1024 -type rand -matrix detailed
+[87]     ```
+[88]     
+[89] 7.  To generate multiple sequential 1 MB write streams, simulating 1 MB RAID-0 stripes:
+[90]     
+[91]     ```
+[92]     $ orion -run advanced -simulate raid0 \
+[93]     -stripe 1024 -write 100 -type seq -matrix col -num_small 0
+[94]     ```
+[95]     
+[96] 8.  To generate combinations of 32 KB and 1 MB reads to random locations:
+[97]     
+[98]     ```
+[99]     -run advanced -size_small 32 -size_large 1024 -type rand -matrix detailed
+[100]     ```
+[101]     
+[102] 9.  To generate multiple sequential 1 MB write streams, simulating RAID0 striping:
+[103]     
+[104]     ```
+[105]     -run advanced -simulate raid0 -write 100 -type seq -matrix col -num_small 0
+[106]     ```
+[107]     
+[108] 
+[109] ## Orion Output Files
+[110] 
+[111] The output files for a test run are prefixed by <testname\>\_<date\> where date is yyyymmdd\_hhmm.
+[112] 
+[113] [Table 17-7](IO-configuration-and-design.md) lists the Orion output files.
+[114] 
+[115] Table 17-7 Orion Generated Output Files
+[116] 
+[117] | Output File                       | Description                                                                                           
+[117]                                 |
+[118] | --------------------------------- | ------------------------------------------------------------------------------------------------------
+[118] ------------------------------- |
+[119] | <testname\>\_<date\>\_hist.csv    | Histogram of I/O latencies.                                                                           
+[119]                                 |
+[120] | <testname\>\_<date\>\_iops.csv    | Performance results of small I/Os in IOPS.                                                            
+[120]                                 |
+[121] | <testname\>\_<date\>\_lat.csv     | Latency of small I/Os in microseconds.                                                                
+[121]                                 |
+[122] | <testname\>\_<date\>\_mbps.csv    | Performance results of large I/Os in MBPS.                                                            
+[122]                                 |
+[123] | <testname\>\_<date\>\_summary.txt | Summary of the input parameters, along with the minimum small I/O latency (in secs), the maximum MBPS,
+[123]  and the maximum IOPS observed. |
+[124] | <testname\>\_<date\>\_trace.txt   | Extended, unprocessed output.                                                                         
+[124]                                 |
+[125] 
+[126] > Note:
+[127] > 
+[128] > If you are performing write tests, be prepared to lose any data stored on the LUNs.
+[129] 
+[130] ### Orion Sample Output Files
+[131] 
+[132] Orion creates several output files as specified in [Table 17-7](IO-configuration-and-design.md). For the sample "mytest" shown in the sectio
+[132] n, "[Getting Started with Orion](IO-configuration-and-design.md)", the output files are:
+[133] 
+[134] -   mytest\_summary.txt: This file contains:
+[135]     
+[136]     -   Input parameters
+[137]         
+[138]     -   Maximum throughput observed for the Large Random/Sequential workload
+[139]         
+[140]     -   Maximum I/O rate observed for the Small Random workload
+[141]         
+[142]     -   Minimum latency observed for the Small Random workload
+[143]         
+[144] -   mytest\_mbps.csv: comma-delimited value file containing the data transfer rate (MBPS) results for the Large Random/Sequential workload. 
+[144] In the general case, this and all other CSV files contains a two-dimensional table. Each row in the table corresponds to a large I/O load le
+[144] vel and each column corresponds to a specific small I/O load level. Thus, the column headings are the number of outstanding small I/Os and t
+[144] he row headings are the number of outstanding large I/Os (for random large I/O tests) or the number of sequential streams (for sequential la
+[144] rge I/O tests).
+[145]     
+[146]     The following example shows the first few data points of the Orion MBPS output CSV file for "mytest". The simple mytest command-line doe
+[146] s not test combinations of large and small I/Os. Hence, the MBPS file has just one column corresponding to 0 outstanding small I/Os. In this
+[146]  example, at a load level of 8 outstanding large reads and no small I/Os, the report data indicates a throughput of 103.06 MBPS.
+[147]     
+[148]     ```
+[149]     Large/Small,       0
+[150]     
+[151]     1,   19.18
+[152]     2,   37.59
+[153]     4,   65.53
+[154]     6,   87.03
+[155]     8,  103.06
+[156]     10,  109.67
+[157]     . .   . . .
+[158]     . .   . . .
+[159]     ```
+[160]     
+[161]     The following graph shows a sample data transfer rate measured at different large I/O load levels. This graph can be generated by loadin
+[161] g `mytest_mbps.csv` into a spreadsheet and graphing the data points. Orion does not directly generate such graphs. The x-axis corresponds to
+[161]  the number of outstanding large reads and the y-axis corresponds to the throughput observed.
+[162]     
+[163]     The graph shows typical storage system behavior. As the number of outstanding I/O requests is increased, the throughput increases. Howev
+[163] er, at a certain point the throughput level stabilizes, indicating the storage system's maximum throughput value.
+[164]     
+[165]     Figure 17-2 Sample I/O Load Levels
+[166]     
+[167]     ![alt=Description of Figure 17-2 follows](.img/tgdba_figure_172_sample_io_load_levels.gif)  
+[168]     [Description of "Figure 17-2 Sample I/O Load Levels"](img_text/figure_172_sample_io_load_levels.md)
+[169]     
+[170] -   mytest\_iops.csv: Comma-delimited value file containing the I/O throughput (in IOPS) results for the Small Random workload. Like in the 
+[170] MBPS file, the column headings are the number of outstanding small I/Os and the row headings are the number of outstanding large I/Os, when 
+[170] testing large random, or the number of sequential streams (for large sequential).
+[171]     
+[172]     In the general case, a CSV file contains a two-dimensional table. However, for a simple test where you are not testing combinations of l
+[172] arge and small I/Os the results file has just one row. Hence, the IOPS results file just has one row with 0 large I/Os. As shown in the foll
+[172] owing example, data point with 12 outstanding small reads and no large I/Os provides a sample throughput of 951 IOPS.
+[173]     
+[174]     ```
+[175]     Large/Small,     1,     2,     3,     6,     9,    12 . . . .
+[176]     
+[177]     0,             105,   208,   309,   569,   782,   951 . . . .
+[178]     ```
+[179]     
+[180]     The following graph is generated by loading `mytest_iops.csv` into Excel and charting the data. This graph illustrates the IOPS throughp
+[180] ut seen at different small I/O load levels.
+[181]     
+[182]     The graph shows typical storage system behavior. As the number of outstanding I/O requests is increased, the throughput increases. Howev
+[182] er, at a certain point, the throughput level stabilizes, indicating the storage system reaches a maximum throughput value. At higher through
+[182] put levels, the latency for the I/O requests also increase significantly. Therefore, it is important to view this data with the latency data
+[182]  provided in the generated latency results in mytest\_lat.csv.
+[183]     
+[184]     Figure 17-3 I/O Throughput at Different Small I/O Load Levels
+[185]     
+[186]     ![alt=Description of Figure 17-3 follows](.img/tgdba_figure_173_io_throughput_at_different_small_io_load_levels.gif)  
+[187]     [Description of "Figure 17-3 I/O Throughput at Different Small I/O Load Levels"](img_text/figure_173_io_throughput_at_different_small_io
+[187] _load_levels.md)
+[188]     
+[189] -   mytest\_lat.csv: Comma-delimited value file containing the latency results for the Small Random workload. As with the MBPS and IOPS file
+[189] s, the column headings are the number of outstanding small I/Os and the row headings are the number of outstanding large I/Os (when testing 
+[189] large random I/Os) or the number of sequential streams.
+[190]     
+[191]     In the general case, a CSV file contains a two-dimensional table. However, for a simple test where you are not testing combinations of l
+[191] arge and small I/Os the results file has just one row. Hence, the IOPS results file just has one row with 0 large I/Os. In the following exa
+[191] mple, at a sustained load level of 12 outstanding small reads and no large I/Os, the generated results show an I/O turn-around latency of 22
+[191] .25 milliseconds.
+[192]     
+[193]     ```
+[194]     Large/Small, 1, 2, 3, 6, 9, 12 . . . .
+[195]     
+[196]     0, 14.22, 14.69, 15.09, 16.98, 18.91, 21.25 . . . .
+[197]     ```
+[198]     
+[199]     The following graph is generated by loading `mytest_lat.csv` into Excel and charting the data. This graph illustrates the small I/O late
+[199] ncy at different small I/O load levels for mytest.
+[200]     
+[201]     Figure 17-4 I/O Latency at Small I/O Load Levels
+[202]     
+[203]     ![alt=Description of Figure 17-4 follows](.img/tgdba_figure_174_io_latency_at_small_io_load_levels.gif)  
+[204]     [Description of "Figure 17-4 I/O Latency at Small I/O Load Levels"](img_text/figure_174_io_latency_at_small_io_load_levels.md)
+[205]     
+[206] -   mytest\_trace.txt: Contains the extended, unprocessed test output.
+[207]     
+[208]     > Note:
+[209]     > 
+[210]     > Orion reports errors that occur during a test on standard output.
+[211]     
+[212] 
+[213] ## Orion Troubleshooting
+[214] 
+[215] 1.  If you are getting an I/O error on one or more of the volumes specified in the <testname\>.lun file:
+[216]     
+[217]     -   Verify that you can access the volume in the same mode as the test, read or write, using a file copy program such as `dd`.
+[218]         
+[219]     -   Verify that your host operating system version can do asynchronous I/O.
+[220]         
+[221]     -   On Linux and Solaris, the library `libaio` must be in the standard lib directories or accessible through the shell environment's lib
+[221] rary path variable (usually LD\_LIBRARY\_PATH or LIBPATH, depending on your shell).
+[222]         
+[223] 2.  If you run on NAS storage:
+[224]     
+[225]     -   The file system must be properly mounted for Orion to run. Please consult your Oracle Installation Guide for directions (for example
+[225] , the section, Appendix B "Using NAS Devices" in the Database Installation Guide for Linux x86).
+[226]         
+[227]     -   The mytest.lun file should contain one or more paths of existing files. Orion does not work on directories or mount points. The file
+[227]  has to be large enough for a meaningful test. The size of this file should represent the eventual expected size of your datafiles (say, aft
+[227] er a few years of use).
+[228]         
+[229]     -   You may see poor performance doing asynchronous I/O over NFS on Linux (including 2.6 kernels).
+[230]         
+[231]     -   If you are doing read tests and the reads are hitting untouched blocks of the file that were not initialized or previously written, 
+[231] some smart NAS systems may "fake" the read by returning zeroed-out blocks. When this occurs, you see unexpectedly good performance.
+[232]         
+[233]         The workaround is to write all blocks, using a tool such as `dd`, before performing the read test.
+[234]         
+[235] 3.  If you run Orion on Windows: Testing on raw partitions requires temporarily mapping the partitions to drive letters and specifying these
+[235]  drive letters in the test.lun file.
+[236]     
+[237] 4.  If you run Orion 32-bit Linux/x86 binary on an x86\_64 system: Please copy a 32-bit libaio.so file from a 32-bit computer running the sa
+[237] me Linux version.
+[238]     
+[239] 5.  If you are testing with a lot of disks (`num_disks` greater than around 30):
+[240]     
+[241]     -   You should use the -duration option (see the optional parameters section for more details) to specify a long duration (like 120 seco
+[241] nds or more) for each data point. Since Orion tries to keep all the spindles running at a particular load level, each data point requires a 
+[241] ramp-up time, which implies a longer duration for the test.
+[242]         
+[243]     -   You may get the following error message, instructing you to increase the duration value:
+[244]         
+[245]         ```
+[246]         Specify a longer -duration value.
+[247]         ```
+[248]         
+[249]         A duration of 2x the number of spindles seems to be a good rule of thumb. Depending on your disk technology, your platform may need 
+[249] more or less time.
+[250]         
+[251] 6.  If you get an error about libraries being used by Orion:
+[252]     
+[253]     -   Linux/Solaris: See I/O error troubleshooting.
+[254]         
+[255]     -   NT-Only: Do not move/remove the Oracle libraries included in the distribution. These must be in the same directory as orion.exe.
+[256]         
+[257] 7.  If you are seeing performance numbers that are "unbelievably good":
+[258]     
+[259]     -   You may have a large read or write cache, or read and write cache somewhere between the Orion program and the disk spindles. Typical
+[259] ly, the storage array controller has the biggest effect. Find out the size of this cache and use the -cache\_size advanced option to specify
+[259]  it to Orion (see the optional parameters section for more details).
+[260]         
+[261]     -   The total size of your volumes may be really small compared to one or more caches along the way. Try to turn off the cache. This is 
+[261] needed if the other volumes sharing your storage show significant I/O activity in a production environment (and end up using large parts of 
+[261] the shared cache).
+[262]         
+[263] 8.  If Orion is reporting a long estimated run time:
+[264]     
+[265]     -   The run time increases when `-num_disks` is high. Orion internally uses a linear formula to determine how long it takes to saturate 
+[265] the given number of disks.
+[266]         
+[267]     -   The `-cache_size` parameter affects the run time, even when it is not specified. Orion does cache warming for two minutes per data p
+[267] oint by default. If you have turned off the cache, specify `-cache_size 0`.
+[268]         
+[269]     -   The run time increases when a long -duration value is specified, as expected.

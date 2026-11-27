@@ -1,0 +1,119 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="topic">
+      <meta name="DC.Title" content="Monitoring and Tracing SQL">
+      <meta name="abstract" content="Use DBMS_MONITOR to track database operations, SQL Test Case Builder to package information relating to a performance problem, and SQL Trace to generate diagnostic data for problem SQL statements.">
+      <meta name="description" content="Use DBMS_MONITOR to track database operations, SQL Test Case Builder to package information relating to a performance problem, and SQL Trace to generate diagnostic data for problem SQL statements.">
+      <meta name="DC.subject" content="tracing, SQL trace facility, end-to-end application tracing, DBMS_MONITOR package">
+      <meta name="keywords" content="tracing, SQL trace facility, end-to-end application tracing, DBMS_MONITOR package">
+      <meta name="DC.Contributor" content="Nigel Bayliss">
+      <meta name="DC.Contributor" content="Maria Colgan">
+      <meta name="DC.Contributor" content="Tom Kyte">
+      <meta name="DC.Creator" content="Hermann Baer">
+      <meta name="DC.Creator" content="Bjorn Bolltoft">
+      <meta name="DC.Creator" content="Ali Cakmak">
+      <meta name="DC.Creator" content="Sunil Chakkappen">
+      <meta name="DC.Creator" content="Immanuel Chan">
+      <meta name="DC.Creator" content="Deba Chatterjee">
+      <meta name="DC.Creator" content="Chris Chiappa">
+      <meta name="DC.Creator" content="Dinesh Das">
+      <meta name="DC.Creator" content="Kurt Engeleiter">
+      <meta name="DC.Creator" content="Leonidas Galanis">
+      <meta name="DC.Creator" content="William Endress">
+      <meta name="DC.Creator" content="Marcus Fallen">
+      <meta name="DC.Creator" content="Bruce Golbus">
+      <meta name="DC.Creator" content="Katsumi Inoue">
+      <meta name="DC.Creator" content="Praveen Kumar Tupati Jaganath">
+      <meta name="DC.Creator" content="Mark Jefferys">
+      <meta name="DC.Creator" content="Shantanu Joshi">
+      <meta name="DC.Creator" content="Adam Kociubes">
+      <meta name="DC.Creator" content="Keith Laker">
+      <meta name="DC.Creator" content="Allison Lee">
+      <meta name="DC.Creator" content="Sue Lee">
+      <meta name="DC.Creator" content="Cheng Li">
+      <meta name="DC.Creator" content="David McDermid">
+      <meta name="DC.Creator" content="Colin McGregor">
+      <meta name="DC.Creator" content="Ajit Mylavarapu">
+      <meta name="DC.Creator" content="Ted Persky">
+      <meta name="DC.Creator" content="Lei Sheng">
+      <meta name="DC.Creator" content="Ekrem Soylemez">
+      <meta name="DC.Creator" content="Hong Su">
+      <meta name="DC.Creator" content="Murali Thiyagarajah">
+      <meta name="DC.Creator" content="Randy Urbano">
+      <meta name="DC.Creator" content="Sahil Vazirani">
+      <meta name="DC.Creator" content="Bharath Venkatakrishnan">
+      <meta name="DC.Creator" content="Hailing Yu">
+      <meta name="DC.Creator" content="John Zimmerman">
+      <meta name="DC.Creator" content="Frederick Kush">
+      <meta name="DC.Creator" content="Lance Ashdown">
+      <meta name="DC.Publisher" content="April2025">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-CA494EFF-53D7-4345-9576-8FED65F35AAE">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="abstract" content="Use DBMS_MONITOR to track database operations, SQL Test Case Builder to package information relating to a performance problem, and SQL Trace to generate diagnostic data for problem SQL statements.">
+      <meta name="description" content="Use DBMS_MONITOR to track database operations, SQL Test Case Builder to package information relating to a performance problem, and SQL Trace to generate diagnostic data for problem SQL statements.">
+      <title>Monitoring and Tracing SQL</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content="SQL Tuning Guide">
+      <meta property="og:description" content="Use DBMS_MONITOR to track database operations, SQL Test Case Builder to package information relating to a performance problem, and SQL Trace to generate diagnostic data for problem SQL statements.">
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="SQL Tuning Guide">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="sql-tuning-guide.pdf" title="PDF File" type="application/pdf">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2025-04-02T15:26:27-07:00">
+      <meta name="dcterms.title" content="SQL Tuning Guide">
+      <meta name="dcterms.dateCopyrighted" content="2013, 2025">
+      <meta name="dcterms.category" content="database">
+      <meta name="dcterms.identifier" content="E96095-19">
+      
+      <meta name="dcterms.product" content="en/database/oracle/oracle-database/19">
+      
+      <link rel="prev" href="improving-rwp-cursor-sharing.html" title="Previous" type="text/html">
+      <link rel="next" href="monitoring-database-operations.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"database","element_name":"Database","display_in_url":true},"suite":{"short_name":"oracle","element_name":"Oracle","display_in_url":true},"product_group":{"short_name":"not-applicable","element_name":"Not applicable","display_in_url":false},"product":{"short_name":"oracle-database","element_name":"Oracle Database","display_in_url":true},"release":{"short_name":"19","element_name":"Release 19","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="TGSQL">
+    <meta name="dcterms.release" content="Release 19">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Monitoring and Tracing SQL","description":"Use DBMS_MONITOR to track database operations, SQL Test Case Builder to package information relating to a performance problem, and SQL Trace to generate diagnostic data for problem SQL statements.","datePublished":"2025-04-15 CST","dateModified":"2025-04-15 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="improving-rwp-cursor-sharing.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="monitoring-database-operations.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article class>
+         <a id="GUID-CA494EFF-53D7-4345-9576-8FED65F35AAE" name="GUID-CA494EFF-53D7-4345-9576-8FED65F35AAE"></a><a id="TGSQL595"></a>
+         
+         <h2 id="TGSQL-GUID-CA494EFF-53D7-4345-9576-8FED65F35AAE" class="sect2"><span class="enumeration_part">Part VII </span>Monitoring and Tracing SQL
+         </h2>
+         <div class="ind">
+            <div>
+               <p>Use <code class="codeph">DBMS_MONITOR</code> to track database operations, SQL Test Case Builder to package information relating to a performance problem, and SQL Trace to generate diagnostic data for problem SQL statements.
+               </p>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

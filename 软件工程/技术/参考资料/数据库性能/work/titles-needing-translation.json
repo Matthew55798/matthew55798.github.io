@@ -1,0 +1,177 @@
+[
+  {
+    "guide": "tgdba",
+    "base": "part-I-database-performance-fundamentals",
+    "type": "part",
+    "en": "Part I Database Performance Fundamentals",
+    "zhH1": null
+  },
+  {
+    "guide": "tgdba",
+    "base": "part-II-diagnosing-and-tuning-database-performance",
+    "type": "part",
+    "en": "Part II Diagnosing and Tuning Database Performance",
+    "zhH1": null
+  },
+  {
+    "guide": "tgdba",
+    "base": "part-III-tuning-database-memory",
+    "type": "part",
+    "en": "Part III Tuning Database Memory",
+    "zhH1": null
+  },
+  {
+    "guide": "tgdba",
+    "base": "part-IV-managing-system-resources",
+    "type": "part",
+    "en": "Part IV Managing System Resources",
+    "zhH1": null
+  },
+  {
+    "guide": "inmem",
+    "base": "concepts-for-the-im-column-store",
+    "type": "part",
+    "en": "Part I Oracle Database In-Memory Concepts",
+    "zhH1": null
+  },
+  {
+    "guide": "inmem",
+    "base": "configuring-the-im-column-store",
+    "type": "part",
+    "en": "Part II Configuring and Populating the IM Column Store",
+    "zhH1": null
+  },
+  {
+    "guide": "inmem",
+    "base": "advanced-optimizations-for-in-memory-queries",
+    "type": "part",
+    "en": "Part III Optimizing In-Memory Queries",
+    "zhH1": null
+  },
+  {
+    "guide": "inmem",
+    "base": "high-availability-and-the-im-column-store",
+    "type": "part",
+    "en": "Part IV High Availability and the IM Column Store",
+    "zhH1": null
+  },
+  {
+    "guide": "inmem",
+    "base": "in-memory-reference",
+    "type": "part",
+    "en": "Part V Database In-Memory Reference",
+    "zhH1": null
+  },
+  {
+    "guide": "inmem",
+    "base": "using-im-column-store-in-enterprise-manager",
+    "type": "chapter",
+    "en": "A Using IM Column Store in Cloud Control",
+    "zhH1": "A.1 满足在 Cloud Control 中使用 IM 列存储的先决条件"
+  },
+  {
+    "guide": "inmem",
+    "base": "intro-to-in-memory-column-store",
+    "type": "chapter",
+    "en": "1 Introduction to Oracle Database In-Memory",
+    "zhH1": "1.1 分析应用程序面临的挑战"
+  },
+  {
+    "guide": "inmem",
+    "base": "in-memory-column-store-architecture",
+    "type": "chapter",
+    "en": "2 In-Memory Column Store Architecture",
+    "zhH1": "2.1 双格式：列与行"
+  },
+  {
+    "guide": "inmem",
+    "base": "enabling-the-im-column-store",
+    "type": "chapter",
+    "en": "3 Enabling and Sizing the IM Column Store",
+    "zhH1": "3.1 启用 IM 列存储概述"
+  },
+  {
+    "guide": "inmem",
+    "base": "populating-objects-in-memory",
+    "type": "chapter",
+    "en": "4 Enabling Objects for In-Memory Population",
+    "zhH1": "4.1 关于手动启用对象以进行内存填充"
+  },
+  {
+    "guide": "inmem",
+    "base": "populating-the-imcs-manually",
+    "type": "chapter",
+    "en": "5 Populating the IM Column Store Manually",
+    "zhH1": "5.1 关于手动填充 In-Memory 对象"
+  },
+  {
+    "guide": "inmem",
+    "base": "configuring-memory-management",
+    "type": "chapter",
+    "en": "6 Automating Management of In-Memory Objects",
+    "zhH1": "6.1 为 IM 列存储启用 ADO"
+  },
+  {
+    "guide": "inmem",
+    "base": "optimizing-in-memory-expressions",
+    "type": "chapter",
+    "en": "7 Optimizing Queries with In-Memory Expressions",
+    "zhH1": "7.1 关于 IM 表达式"
+  },
+  {
+    "guide": "inmem",
+    "base": "optimizing-queries-with-join-groups",
+    "type": "chapter",
+    "en": "8 Optimizing Joins with Join Groups",
+    "zhH1": "8.1 关于内存连接（In-Memory Joins）"
+  },
+  {
+    "guide": "inmem",
+    "base": "optimizing-in-memory-aggregation",
+    "type": "chapter",
+    "en": "9 Optimizing Aggregation",
+    "zhH1": "9.1 使用 VECTOR GROUP BY 优化内存聚合（In-Memory Aggregation）"
+  },
+  {
+    "guide": "inmem",
+    "base": "repopulation-and-dml",
+    "type": "chapter",
+    "en": "10 Optimizing Repopulation of the IM Column Store",
+    "zhH1": "10.1 关于 IM 列存储的重新填充"
+  },
+  {
+    "guide": "inmem",
+    "base": "managing-im-faststart-for-im-column-store",
+    "type": "chapter",
+    "en": "11 Managing IM FastStart for the IM Column Store",
+    "zhH1": "11.1 关于 IM FastStart"
+  },
+  {
+    "guide": "inmem",
+    "base": "deploying-in-memory-in-oracle-rac",
+    "type": "chapter",
+    "en": "12 Deploying IM Column Stores in Oracle RAC",
+    "zhH1": "12.1 数据库内存（Database In-Memory）与 Oracle RAC 概述"
+  },
+  {
+    "guide": "inmem",
+    "base": "deploying-im-column-store-with-adg",
+    "type": "chapter",
+    "en": "13 Deploying an IM Column Store with Oracle Active Data Guard",
+    "zhH1": "13.1 关于数据库内存（Database In-Memory）与 Active Data Guard（活动数据卫士）"
+  },
+  {
+    "guide": "inmem",
+    "base": "init-parameters-for-im-column-store",
+    "type": "chapter",
+    "en": "14 In-Memory Initialization Parameters",
+    "zhH1": null
+  },
+  {
+    "guide": "inmem",
+    "base": "views-related-to-im-column-store",
+    "type": "chapter",
+    "en": "15 In-Memory Views",
+    "zhH1": null
+  }
+]

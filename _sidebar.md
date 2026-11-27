@@ -66,6 +66,7 @@
         - [第12章 微调生成模型](/软件工程/技术/AI/LLM业务实战/第12章%20微调生成模型.md)
     - **参考资料**
       - [Gitee 高星后台管理系统权限与用户体系调研](/软件工程/技术/参考资料/Gitee%20高星后台管理系统权限与用户体系调研.md)
+      - [文档解析与报告生成开源方案调研](/软件工程/技术/参考资料/文档解析与报告生成开源方案调研.md)
       - <a href="/软件工程/技术/参考资料/阿里巴巴%20Java%20开发手册%20黄山版.pdf" target="_blank" data-nosearch>阿里巴巴 Java 开发手册（黄山版）· PDF</a>
       - <a href="/软件工程/技术/参考资料/面试指北.pdf" target="_blank" data-nosearch>面试指北 · PDF</a>
       - <a href="/软件工程/技术/参考资料/alibaba-p3c-license.txt" target="_blank" data-nosearch>alibaba-p3c 许可证 · TXT</a>
