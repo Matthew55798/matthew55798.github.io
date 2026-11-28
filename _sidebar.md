@@ -49,6 +49,10 @@
     - **AI**
       - [AI 工程词汇](/软件工程/技术/AI/AI工程词汇.md)
       - [AI Coding for Real Engineers](/软件工程/技术/AI/AI_coding_for_real_engineers.md)
+      - **AI Agent Skills**
+        - [AI Agent Skills 概览](/软件工程/技术/AI/AI_Agent_Skills/README.md)
+        - [Matt Pocock Skills 工程师AI技能集](/软件工程/技术/AI/AI_Agent_Skills/Matt_Pocock_Skills_工程师AI技能集.md)
+        - [pstack AI辅助工程技能集](/软件工程/技术/AI/AI_Agent_Skills/pstack_AI辅助工程技能集.md)
       - **AI工程**
         - [第1章 使用基础模型构建AI应用简介](/软件工程/技术/AI/AI工程/第1章%20使用基础模型构建AI应用简介.md)
         - [第2章 理解基础模型](/软件工程/技术/AI/AI工程/第2章%20理解基础模型.md)
