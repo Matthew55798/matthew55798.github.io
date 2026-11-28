@@ -156,5 +156,5 @@ npx skills add backnotprop/pstack
 
 - [Matt Pocock Skills GitHub](https://github.com/mattpocock/skills)
 - [pstack GitHub](https://github.com/backnotprop/pstack)
-- [AI 工程词汇](/软件工程/技术/AI/AI工程词汇.md)
-- [AI Coding for Real Engineers](/软件工程/技术/AI/AI_coding_for_real_engineers.md)
+- [AI 工程词汇](../AI工程词汇.md)
+- [AI Coding for Real Engineers](../AI_coding_for_real_engineers.md)
