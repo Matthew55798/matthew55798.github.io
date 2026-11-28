@@ -1,8 +1,5 @@
 # 知识库导航指南
 
-**Generated:** 2025-04-04
-**Updated:** 2026-10-02
-
 ## OVERVIEW
 
 中文技术知识库，基于 Docsify 构建，部署于 GitHub Pages。涵盖软件工程、投资、哲学三大领域。
@@ -87,13 +84,22 @@
 ### 导航配置 (_sidebar.md)
 - 缩进使用**2空格**（非Tab）
 - 层级通过缩进深度控制
-- 链接格式：`[显示文字](/路径/文件名.md)`
+- 链接格式：`[显示文字](/路径/文件名.md)`（使用绝对路径，以 `/` 开头）
 - 新增 sidebar 链接优先指向无空格文件名，避免在 URL 中维护 `%20`。
-- README 文件不纳入 `_sidebar.md`，也不要以“目录索引”等名称作为 sidebar 条目展示。
+- README 文件不纳入 `_sidebar.md`，也不要以”目录索引”等名称作为 sidebar 条目展示。
 - `草稿本/` 和 `碎纸堆/` 不属于成体系知识区，不展示在 `_sidebar.md` 中；内容保留为可搜索或通过直链访问。
 - `软件工程/技术/参考资料/` 以「**手册级入口**」展示在 `_sidebar.md` 的 `**参考资料**` 分组，一条资料一份，不逐条展开目录内的所有文件。
-- 参考资料条目的链接形式按目标类型区分： `.md` 用普通 Markdown 链接（站内渲染并进入搜索索引）；`.pdf`、`.txt` 等非 Markdown 资源必须写成原始 HTML 锚点并带 `target="_blank" data-nosearch`，形如 `<a href="/路径/文件.pdf" target="_blank" data-nosearch>显示文字</a>`。原因是 `index.html` 的 `search.paths: 'auto'` 会索引 sidebar 中的所有链接并把目标当 Markdown 抓取，大文件写入 `localStorage` 索引会明显拖慢甚至超出配额。
+- 参考资料条目的链接形式按目标类型区分： `.md` 用普通 Markdown 链接（站内渲染并进入搜索索引）；`.pdf`、`.txt` 等非 Markdown 资源必须写成原始 HTML 锚点并带 `target=”_blank” data-nosearch`，形如 `<a href=”/路径/文件.pdf” target=”_blank” data-nosearch>显示文字</a>`。原因是 `index.html` 的 `search.paths: 'auto'` 会索引 sidebar 中的所有链接并把目标当 Markdown 抓取，大文件写入 `localStorage` 索引会明显拖慢甚至超出配额。
 - 参考资料链接的文件名保留原始命名（含空格、括号），URL 中改用 `%xx` 编码：空格 `%20`、`(` `%28`、`)` `%29`、`&` `%26`。
+
+### 文档内部链接（Docsify 重要规则）
+- **sidebar 链接**（`_sidebar.md`）：必须使用**绝对路径**（以 `/` 开头），如 `[显示文字](/软件工程/技术/文件.md)`
+- **文档内部链接**（如 README.md 中引用其他文档）：必须使用**相对路径**（不带前导 `/`），如 `[显示文字](软件工程/技术/文件.md)`
+- **错误示例**：在 README.md 中使用 `/软件工程/...` 会导致 404 错误
+- **正确示例**：
+  - 在 `_sidebar.md` 中：`[Spark 文档](/软件工程/技术/参考资料/Spark文档/README.md)`
+  - 在 `Spark文档/README.md` 中引用同目录其他文件：`[快速入门](软件工程/技术/参考资料/Spark文档/Spark_快速入门.md)`
+- 这是 Docsify hash 路由机制决定的，混用会导致链接无法正常工作
 
 ### 内容组织
 - README.md 可作为首页或分区说明文件
